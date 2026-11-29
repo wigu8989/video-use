@@ -22,7 +22,7 @@ Rencana pengembangan dan prompt untuk Claude ada di dokumen [Rencana Aplikasi Be
 | 12 | Misi Galaksi Bip | https://claude.ai/artifact/QUKGght5CxCoS67BxT8gpz | `misi-galaksi-bip.html` | (satu file) |
 | 13 | Petualangan Hutan Rimba | https://claude.ai/artifact/SvUiEmjK8Rggz218rnj1sM | `petualangan-hutan-rimba.html` | `tools/` (build_jungle.py) |
 | 14 | Ekspedisi Laut Dalam | https://claude.ai/artifact/ENNKwDGuHZ4U5XvRpYLTWL | `ekspedisi-laut-dalam.html` | `tools/` (build_sea.py) |
-| 15 | Latihan ASAS Hector (1–4 Des 2026) | (lihat bawah) | `latihan-asas.html` | `asas/build.py` + `hector/asas.js` |
+| 15 | Latihan ASAS Hector (1–4 Des 2026) | https://claude.ai/artifact/LMZdwWzTPAp9UGNpd3rDKy | `latihan-asas.html` | `asas/build.py` + `hector/asas.js` |
 
 Terkait: [Soal Ulangan PAK Kelas 2](https://claude.ai/artifact/WUPb3eFLzXDMUihY8HwuhM) dan [Latihan Matematika Kelas 2](https://claude.ai/artifact/Gnge15kbnZeQSP3RTX1VdY) (kodenya tidak ada di folder ini).
 
