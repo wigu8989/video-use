@@ -22,6 +22,7 @@ Rencana pengembangan dan prompt untuk Claude ada di dokumen [Rencana Aplikasi Be
 | 12 | Misi Galaksi Bip | https://claude.ai/artifact/QUKGght5CxCoS67BxT8gpz | `misi-galaksi-bip.html` | (satu file) |
 | 13 | Petualangan Hutan Rimba | https://claude.ai/artifact/SvUiEmjK8Rggz218rnj1sM | `petualangan-hutan-rimba.html` | `tools/` (build_jungle.py) |
 | 14 | Ekspedisi Laut Dalam | https://claude.ai/artifact/ENNKwDGuHZ4U5XvRpYLTWL | `ekspedisi-laut-dalam.html` | `tools/` (build_sea.py) |
+| 15 | Latihan ASAS Hector (1–4 Des 2026) | (lihat bawah) | `latihan-asas.html` | `asas/build.py` + `hector/asas.js` |
 
 Terkait: [Soal Ulangan PAK Kelas 2](https://claude.ai/artifact/WUPb3eFLzXDMUihY8HwuhM) dan [Latihan Matematika Kelas 2](https://claude.ai/artifact/Gnge15kbnZeQSP3RTX1VdY) (kodenya tidak ada di folder ini).
 
@@ -41,6 +42,10 @@ sila.js + data.js + app.js
 ```
 
 Gaya ada di `style.css`. Bagian kepala halaman (title, font) diambil dari `published/rencana-belajar-hector.html`.
+
+### Merakit ulang Latihan ASAS Hector
+
+Mesin yang sama dengan Rencana Belajar Hector, ditambah `source/hector/asas.js` (rencana malam dan soal ASAS: Agama Kristen Bab 3–6, B. Indonesia Bab 1–2, grammar B. Inggris, Pendidikan Pancasila Bab 1–2, Matematika Bab 1–4). Jalankan `python3 build.py` dari folder kerja yang berisi `hector/` di sebelahnya.
 
 ### Data huruf Mandarin
 
