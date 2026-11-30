@@ -1679,7 +1679,7 @@ PLAN.splice(0,PLAN.length,
  {key:'min',day:'Minggu malam',for:'Senin, 30 Nov',school:[['Persiapan','Pemanasan di rumah']],
   tasks:[['mand','Mandarin: ulang Bab 1–3 (kosakata dan kalimat)','15 mnt'],['pak','Agama Kristen Bab 3–4','10 mnt'],['math','Matematika Bab 1: nilai tempat','10 mnt']],tip:'Mulai pelan-pelan. Pilih 10 soal per mapel dulu.'},
  {key:'sen',day:'Senin malam',for:'Selasa, 1 Des',school:[['Mandarin','ASAS: sesuai kisi-kisi'],['Agama Kristen','ASAS: Bab 3, 4, 5, 6']],
-  tasks:[['mand','Mandarin Bab 4–6 + soal campuran Bab 1–6','15 mnt'],['pak','Agama Kristen Bab 5–6, lalu semua bab','15 mnt']],tip:'Besok Mandarin dan Agama Kristen. Bawa bekal makan dan minum.'},
+  tasks:[['mand','Mandarin: ⭐ Kisi-kisi ASAS (lembar latihan sekolah)','20 mnt'],['mand','Mandarin Bab 4–6 + soal campuran','10 mnt'],['pak','Agama Kristen Bab 5–6, lalu semua bab','15 mnt']],tip:'Besok Mandarin dan Agama Kristen. Bawa bekal makan dan minum.'},
  {key:'sel',day:'Selasa malam',for:'Rabu, 2 Des',school:[['B. Indonesia','ASAS: Bab 1 teks petunjuk, Bab 2 fabel']],
   tasks:[['indo','B. Indonesia: teks petunjuk dan fabel','20 mnt'],['indo','Ulang kata benda, kata sifat, antonim, suku kata, kata tanya','10 mnt']],tip:'Satu mapel saja besok. Baca cerita fabel pelan-pelan.'},
  {key:'rab',day:'Rabu malam',for:'Kamis, 3 Des',school:[['B. Inggris','ASAS: present tense, a/an/some/any, preposition, there is/are, would you'],['Pendidikan Pancasila','ASAS: Bab 1 Garuda Pancasila, Bab 2 aturan di rumah']],
@@ -1942,6 +1942,75 @@ for(let k=0;k<6;k++){const borrow=k%2===0;let x,y;do{x=ri(40,95);y=ri(12,35)}whi
  MTH.push({bab:'b2',q:`${x} − ${y} = …`,o:opt3(String(x-y),[String(x-y+10),String(x-y+1),String(Math.abs(x-y-10)||2)]),a:String(x-y),n:`${borrow?'Satuan '+(x%10)+' kurang dari '+(y%10)+', pinjam 1 puluhan':'Tanpa meminjam'}: <b>${x-y}</b>.`})}
 [['Ada 38 siswa laki-laki dan 29 siswa perempuan. Berapa jumlah siswa?',67],['Bu guru punya 75 buku. Dibagikan 48 buku. Sisa buku …',27],['Hector menabung 45 ribu, lalu 36 ribu. Jumlah tabungan Hector … ribu.',81],['Di kebun ada 91 bunga. 57 bunga dipetik. Berapa bunga yang tersisa?',34]].forEach(([q,a])=>MTH.push({bab:'b2',q,o:opt3(String(a),[String(a+10),String(a-10),String(a+1)]),a:String(a),n:`Jawaban: <b>${a}</b>.`}));
 
+/* ---------- Mandarin: Kisi-kisi ASAS (lembar 期末考试复习题) ---------- */
+const CN=['','一','二','三','四','五','六','七','八','九','十','十一','十二','十三','十四'];const MA=[];const mz=q=>{q.bab='asas';MA.push(q)};
+const SK={hp:'横撇 ㇇',sg:'竖钩 亅',sz:'竖折 ㄴ',hg:'横钩 乛',hz:'横折 ㇕',s:'竖 丨',szzg:'竖折折钩 ㄣ',d:'点 丶',h:'横 一',p:'撇 丿',n:'捺 ㇏',t:'提 ㇀'};
+const SKL=Object.values(SK);
+[['欢','huān',1,'hp','又',['口','女']],['字','zì',5,'sg','宀',['子','冖']],['教','jiāo',6,'sg','攵',['子','土']],['汉','hàn',4,'hp','氵',['又','讠']],['画','huà',7,'sz','凵',['一','田']],
+ ['歌','gē',12,'hg','欠',['口','可']],['语','yǔ',5,'hz','讠',['口','五']],['喜','xǐ',2,'s','士',['讠','氵']],['写','xiě',4,'szzg','冖',['宀','一']],['读','dú',10,'d','讠',['十','头']]]
+.forEach(([c,p,n,k,r,rw])=>{
+ mz({zh:c,say:c,fz:c,q:`写笔画 · "${c}" 的${CN[n]}画是 … (goresan ke-${n})`,o:opt3(SK[k],SKL),a:SK[k],n:`Goresan ke-${n} huruf ${c} (${p}) adalah <b>${SK[k]}</b>.`});
+ mz({zh:c,say:c,fz:c,q:`部首 · Radikal huruf "${c}" adalah …`,o:shuf([r,...rw]),a:r,n:`Radikal ${c} adalah <b>${r}</b>.${c==='喜'?' (Sesuai catatan sekolah: 士.)':''}${c==='欢'?' (Sesuai catatan sekolah: 又.)':''}`})});
+[['星','＿星','星',['果','早']],['果','水＿','果',['星','里']],['说','＿汉语','说',['读','话']],['读','＿儿歌','读',['说','卖']],['写','＿汉字','写',['书','字']],['书','＿房','书',['写','我']],
+ ['室','教＿','室',['家','字']],['家','大＿','家',['室','字']],['不','＿对','不',['还','木']],['还','＿会','还',['不','这']],['给','＿老师','给',['拾','合']],['拾','收＿','拾',['给','合']],
+ ['放','＿学','放',['房','方']],['房','＿间','房',['放','方']],['歌','唱＿','歌',['欢','哥']],['欢','喜＿','欢',['歌','又']],['问','＿老师','问',['间','门']],['间','房＿','间',['问','门']],
+ ['没','＿有','没',['洗','汉']],['洗','＿手','洗',['没','先']],['再','＿见','再',['用','在']],['用','＿心','用',['再','月']],['讲','＿中文','讲',['语','井']],['语','汉＿','语',['讲','吾']]]
+.forEach(([c,g,a,w])=>mz({q:`比一比，组词语 · Huruf yang tepat: ${g}`,o:shuf([a,...w]),a,fz:g.replace('＿',a),n:`<b>${g.replace('＿',a)}</b>`}));
+const BANK='今年 · 可是 · 别 · 做 · 在 · 岁 · 给 · 高兴 · 一起 · 是 · 事 · 饿 · 喂 · 昨天 · 买 · 生日';
+[['我＿中文学校学习。','在',['是','给']],['我会＿的＿真不少。','做 … 事',['事 … 做','买 … 事']],['＿我七＿了。','今年 … 岁',['昨天 … 岁','今年 … 事']],['＿你＿说我小。','可是 … 别',['别 … 可是','可是 … 做']],
+ ['小朋友们真＿。','高兴',['生日','一起']],['我＿小学生。','是',['在','给']],['他们＿我＿东西。','给 … 买',['买 … 给','在 … 买']],['同学们＿唱＿歌。','一起 … 生日',['生日 … 一起','一起 … 高兴']],
+ ['小猫＿了我会＿。','饿 … 喂',['喂 … 饿','饿 … 做']],['＿是星期天。','昨天',['今年','生日']]]
+.forEach(([s,a,w])=>mz({q:`选词填空 · ${s}`,sub:'Kotak kata: '+BANK,o:shuf([a,...w]),a,n:`${(()=>{const p=a.split(' … ');let i=0;return s.replace(/＿/g,()=>'<b>'+p[i++]+'</b>')})()}${a==='饿 … 喂'?' · 饿 (è) = lapar, 喂 (wèi) = memberi makan.':''}`}));
+const TR=[['Halo guru','老师好'],['Tidak apa-apa','没关系'],['Punya sopan santun','有礼貌'],['Anak baik','好孩子'],['Di dalam kelas','教室里'],['Maaf','对不起'],['Sama-sama','不用谢'],['Dicatat dalam hati','记心里'],['Sampai jumpa besok','明天见'],['Sudah usai sekolah','放学了']];
+TR.forEach(([id,z])=>mz({q:`翻译成中文 · "${id}"`,o:opt3(z,TR.map(x=>x[1])),a:z,say:z,lang:'zh',n:`${id} = <b>${z}</b>`}));
+[['没关＿ (tidak apa-apa)','系',['糸','条']],['好＿子 (anak baik)','孩',['该','亥']],['有礼＿ (sopan santun)','貌',['猫','皃']],['对不＿ (maaf)','起',['走','已']],['不用＿ (sama-sama)','谢',['射','讲']],['记心＿ (dicatat dalam hati)','里',['理','黑']],
+ ['教＿里 (di dalam kelas)','室',['屋','字']],['小猫＿了 (kucing lapar)','饿',['喂','我']],['我会＿小猫 (memberi makan)','喂',['饿','畏']]]
+.forEach(([g,a,w])=>mz({q:`Hati-hati tulisan · Huruf yang benar: ${g}`,o:shuf([a,...w]),a,fz:g.split(' ')[0].replace('＿',a),n:`Yang benar: <b>${g.split(' ')[0].replace('＿',a)}</b>.`}));
+[[['在','学校','我们','教','老师','汉语','说'],'老师在学校教我们说汉语。','Guru mengajar kami berbicara bahasa Mandarin di sekolah.',['老师','在','学校','教','我们','说','汉语']],
+ [['中文','她','是','老师','的','谁'],'她是谁的中文老师？','Dia guru bahasa Mandarin siapa?',['她','是','谁','的','中文','老师']],
+ [['喜欢','不','写','汉字','同学们'],'同学们不喜欢写汉字。','Teman-teman tidak suka menulis huruf Mandarin.',['同学们','不','喜欢','写','汉字']],
+ [['是','那','姐姐','不','教室','的'],'那不是姐姐的教室。','Itu bukan kelas kakak.',['那','不','是','姐姐','的','教室']],
+ [['哥哥','书','爸爸','买','明天','和','去','上午'],'明天上午爸爸和哥哥去买书。','Besok pagi ayah dan kakak pergi membeli buku.',['明天','上午','爸爸','和','哥哥','去','买','书'],['爸爸和哥哥明天上午去买书']],
+ [['的','生日','昨天','谁','是'],'昨天是谁的生日？','Kemarin ulang tahun siapa?',['昨天','是','谁','的','生日']],
+ [['朋友','是','好','的','他','不','我'],'他不是我的好朋友。','Dia bukan teman baik saya.',['他','不','是','我','的','好','朋友']],
+ [['给','书','妈妈','一本','我','买了'],'妈妈给我买了一本书。','Ibu membelikan saya sebuah buku.',['妈妈','给','我','买了','一本','书']],
+ [['一个','来','有','朋友','下午','我们家'],'下午有一个朋友来我们家。','Sore nanti ada seorang teman datang ke rumah kita.',['下午','有','一个','朋友','来','我们家']],
+ [['还会','会','小朋友','读儿歌','汉字','写'],'小朋友会写汉字，还会读儿歌。','Anak-anak bisa menulis huruf Mandarin, juga bisa membaca lagu anak.',['小朋友','会','写','汉字','还会','读儿歌']]]
+.forEach(([shown,s,m,w,alt])=>mz({build:w,alt:alt||[],say:s.replace(/[，。？]/g,''),q:`连词成句 · Susun: ${shown.join(' / ')}`,sub:m,n:`<b>${s}</b> = ${m}`}));
+[['Gambar: nenek mempersilakan duduk. A: 请坐！ B: …','谢谢。',['不用谢。','没关系。']],['A: 谢谢！ B: …','不用谢。',['对不起。','请坐。']],['Kalender: hari Rabu. A: 今天是星期几？ B: …','今天是星期三。',['今天是星期五。','昨天是星期三。']],
+ ['Gambar: kakak laki-laki dan kakak perempuan. A: 他们是谁？ B: …','他们是我的哥哥和姐姐。',['他们是我的爸爸和妈妈。','他是我的哥哥。']],['Gambar: ayah dan ibu. A: 他们是谁？ B: …','他们是我的爸爸和妈妈。',['他们是我的哥哥和姐姐。','她是我的妈妈。']],
+ ['Gambar: kakek. A: 他是你的爷爷吗？ B: …','是的，他是我的爷爷。',['不是，她是我的奶奶。','他是我的爸爸。']],['Gambar: lukisan bernama 小云. A: 这是小云的画儿吗？ B: …','是的，这是小云的画儿。',['不是，这是我的书。','是的，这是小云的本子。']],
+ ['Gambar: pena dan buku tulis bernama 马小高. A: 这是马小高的笔和本子吗？ B: …','是的，这是马小高的笔和本子。',['不是，这是我的笔。','这是谁的书？']]]
+.forEach(([q,a,w])=>mz({q:`看图完成对话 · ${q}`,o:shuf([a,...w]),a,n:`<b>${a}</b>`}));
+[['🎂 kue ulang tahun','蛋糕',['旦糕','蛋羔']],['🍞 roti','面包',['面饱','而包']],['🥛 susu','牛奶',['午奶','牛乃']],['🍎 buah','水果',['水课','木果']],['👕 mencuci baju','洗衣',['先衣','洗农']],['🐱 memberi makan kucing','喂猫',['饿猫','喂苗']],
+ ['🧼 mencuci tangan','洗手',['洗毛','先手']],['📖 membaca buku','看书',['着书','看节']],['💌 kartu ulang tahun','生日卡',['生目卡','牛日卡']],['✏️ alat tulis','文具',['文且','又具']],['🧸 mainan','玩具',['完具','玩且']],['🚗 mengemudi mobil','开车',['井车','开东']],
+ ['🛁 mandi','洗澡',['洗燥','洗躁']],['🎧 mendengar lagu','听歌',['听哥','斤歌']],['👋 sampai jumpa','再见',['在见','再贝']],['😋 sangat lapar','真饿',['真喂','直饿']],['🙋 numpang tanya','请问',['情问','请间']],['🙇 maaf','对不起',['对不走','时不起']],
+ ['✍️ menulis huruf','写字',['与字','写子']],['🗣️ berbicara bahasa Mandarin','讲中文',['进中文','讲中又']]]
+.forEach(([g,a,w])=>mz({q:`看图写汉字 · ${g}. Tulisan yang benar adalah …`,o:shuf([a,...w]),a,fz:a,say:a,lang:'zh',n:`${g} = <b>${a}</b>`}));
+[['会','Gambar: 小云 membereskan kamar.','小云会收拾房间。',['小云会收拾书包。','小云不会收拾房间。']],['买','Gambar: kakak membeli susu dan roti.','哥哥买了牛奶和面包。',['哥哥买了蛋糕和水果。','哥哥给我牛奶和面包。']],
+ ['喜欢','Gambar: kakak perempuan membaca buku di rak buku.','姐姐喜欢看书。',['姐姐不喜欢看书。','姐姐喜欢唱歌。']],['给','Gambar: kakak memberi saya kue dan tas.','哥哥给我买了蛋糕和书包。',['哥哥买了蛋糕和书包。','我给哥哥买了蛋糕。']],
+ ['在…里','Gambar: murid-murid bernyanyi di kelas.','同学们在教室里唱歌。',['同学们在家里唱歌。','同学们在教室里写字。']],['不喜欢','Gambar: kakak cemberut melihat buku.','哥哥不喜欢看书。',['哥哥喜欢看书。','哥哥不会看书。']],
+ ['不会','Gambar: ibu tidak bisa menyetir mobil.','妈妈不会开车。',['妈妈会开车。','妈妈不喜欢开车。']],['给','Gambar: ibu memberikan mainan robot.','妈妈给我买了玩具。',['妈妈买了文具。','我给妈妈买了玩具。']]]
+.forEach(([k,g,a,w])=>mz({q:`看图写句子 · (${k}) ${g} Kalimat yang benar memakai kata ${k}:`,o:shuf([a,...w]),a,say:a,lang:'zh',n:`<b>${a}</b>`}));
+[['洗澡','mandi'],['可是','tetapi'],['真饿','sangat lapar'],['书房','kamar belajar'],['还没来','masih belum datang'],['别去了','jangan pergi lagi'],['收起来','mulai membereskan'],['高兴的事','hal yang menyenangkan'],['不会洗衣','tidak bisa mencuci baju']]
+.forEach(([z,m],i,L)=>mz({zh:z,say:z,q:`听写 Bab 6 · ${z} artinya …`,o:opt3(m,L.map(x=>x[1])),a:m,n:`${z} = <b>${m}</b>.`}));
+QS.mand=[...MA,...QS.mand];
+/* ---------- Bahan dikte (听写列表) Bab 1–4 ---------- */
+const DW={1:[['教汉字','mengajar huruf Mandarin'],['读儿歌','membaca lagu anak'],['不喜欢','tidak suka'],['年画儿','lukisan tahun baru Imlek'],['在花园里','di taman bunga'],['学写汉字','belajar menulis Hanzi'],['汉语老师','guru bahasa Mandarin'],['爱读书','suka membaca buku'],['喜欢上学','suka pergi ke sekolah']],
+ 2:[['五本书','lima buah buku'],['在这里','di sini'],['你好吗','apa kabar'],['写字本','buku menulis'],['看中文书','membaca buku Mandarin'],['不是她的','bukan punya dia (perempuan)'],['这个同学','teman sekolah ini'],['那是我的','itu punya saya'],['真不好看','sungguh tidak bagus dilihat']],
+ 3:[['下午','sore hari'],['听写','dikte'],['今年','tahun ini'],['告诉','memberi tahu'],['放学了','sudah pulang sekolah'],['问老师','bertanya pada guru'],['真开心','sungguh senang'],['新朋友','teman baru'],['今天早上','pagi ini']],
+ 4:[['谢谢你','terima kasih'],['记下来','catatlah'],['对不起','maaf'],['没关系','tidak apa-apa'],['不用谢','sama-sama'],['请说中文','silakan berbicara bahasa Mandarin'],['礼貌用语','bahasa sopan santun'],['没有礼貌','tidak sopan'],['再见老师','selamat tinggal, Guru']]};
+const DS={2:['大家喜欢在教室里读儿歌。','是的，那里是我的新教室。','老师在学校和我们讲汉语。','不，她不是马小云的奶奶。','那是妈妈的本子和黑笔吗？'],
+ 3:['后天是星期五吗？','马小云是我的好朋友。','这是谁的红笔和写字本？','爷爷和奶奶喜欢听中文歌。','妈妈告诉我，天上有星星。'],
+ 4:['大家要讲礼貌。','请问，教室在哪里？','妈妈教我们用笔写汉字。','我们做好朋友，好吗？','学生对老师要有礼貌。']};
+const DX=[];
+Object.entries(DW).forEach(([b,L])=>L.forEach(([z,m],i)=>{DX.push({bab:+b,zh:z,say:z,q:`Bab ${b} · 听写列表 · ${z} artinya …`,o:opt3(m,L.map(x=>x[1])),a:m,n:`${z} = <b>${m}</b>.`});
+ if(i%2===0)DX.push({bab:+b,say:z,lang:'zh',q:`Bab ${b} · 听写列表 · Dengarkan. Tulisan yang benar adalah …`,o:opt3(z,L.map(x=>x[0])),a:z,n:`Yang dibacakan: <b>${z}</b> (${m}).`})}));
+Object.entries(DS).forEach(([b,L])=>L.forEach(s=>DX.push({bab:+b,say:s,lang:'zh',q:`Bab ${b} · 听写 · Dengarkan kalimat dikte, lalu pilih yang benar.`,o:opt3(s,L),a:s,n:`<b>${s}</b>`})));
+QS.mand=QS.mand.concat(DX);
+
+SUBJ.mand.babs=['asas',1,2,3,4,5,6,'cerita'];SUBJ.mand.blbl.asas='⭐ Kisi-kisi ASAS';SUBJ.mand.allLbl='Kisi-kisi + Bab 1–6';
+
 /* ---------- pasang ke aplikasi ---------- */
 QS.pak=PAK;
 QS.indo.forEach(q=>q.bab='umum');QS.indo=[...IND,...QS.indo];
@@ -1952,7 +2021,7 @@ QS.pkn=[...PKN,...pkn0.map(q=>Object.assign(q,{bab:/aturan|melanggar/i.test(q.q)
 const keep=k=>SUBJ[k];const old={mand:keep('mand'),indo:keep('indo'),eng:keep('eng'),pkn:keep('pkn'),math:keep('math')};
 Object.keys(SUBJ).forEach(k=>delete SUBJ[k]);
 Object.assign(SUBJ,{
- mand:Object.assign(old.mand,{sub:'Selasa 1 Des · sesuai kisi-kisi Bab 1–6'}),
+ mand:Object.assign(old.mand,{sub:'Selasa 1 Des · ⭐ kisi-kisi ASAS + Bab 1–6'}),
  pak:{name:'Agama Kristen',sub:'Selasa 1 Des · Bab 3, 4, 5, 6',c:'#8A5A2B',check:true,babs:['b3','b4','b5','b6'],blbl:{b3:'Bab 3 Sikap kepada Tuhan',b4:'Bab 4 Petugas sekolah',b5:'Bab 5 Keluarga',b6:'Bab 6 Bertumbuh di sekolah'},allLbl:'Bab 3–6'},
  indo:Object.assign(old.indo,{sub:'Rabu 2 Des · teks petunjuk dan fabel',check:false,babs:['b1','b2','umum'],bonus:['umum'],blbl:{b1:'Bab 1 Teks petunjuk',b2:'Bab 2 Fabel dan kata',umum:'Pengayaan'},allLbl:'Bab 1–2'}),
  eng:Object.assign(old.eng,{sub:'Kamis 3 Des · grammar sesuai kisi-kisi',check:false,babs:['tense','article','prep','there','would','umum'],bonus:['umum'],blbl:{tense:'Present tense (he/she)',article:'a, an, some, any',prep:'Preposition place & time',there:'There is / there are',would:'Would you like…?',umum:'Kosakata Unit 1–4'},allLbl:'Semua grammar'}),
@@ -1961,7 +2030,7 @@ Object.assign(SUBJ,{
 })();
 SUBJ_COL.pak=['#6E52A0','#B9A3E0'];applyTheme();
 SICO.pak='<path d="M12 3v18M7 8h10"/>';
-if(!SAVE.day)V.day='min';
+if(!SAVE.day){const t=new Date(),k=t.getMonth()===10?{29:'min',30:'sen'}[t.getDate()]:t.getMonth()===11?{1:'sel',2:'rab',3:'kam'}[t.getDate()]:null;V.day=k||'min'}
 
 render();
 window.__H={QS,openQuiz,Q:()=>Q};
