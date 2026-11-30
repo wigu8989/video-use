@@ -360,6 +360,43 @@ Object.assign(SUBJ,{
  eng:Object.assign(old.eng,{sub:'Kamis 3 Des · grammar sesuai kisi-kisi',check:false,babs:['tense','article','prep','there','would','umum'],bonus:['umum'],blbl:{tense:'Present tense (he/she)',article:'a, an, some, any',prep:'Preposition place & time',there:'There is / there are',would:'Would you like…?',umum:'Kosakata Unit 1–4'},allLbl:'Semua grammar'}),
  pkn:Object.assign(old.pkn,{name:'Pendidikan Pancasila',sub:'Kamis 3 Des · Bab 1 Garuda, Bab 2 aturan di rumah',babs:['garuda','aturan','sederhana'],bonus:['sederhana'],blbl:{garuda:'Bab 1 Garuda Pancasila',aturan:'Bab 2 Aturan di rumah',sederhana:'Hidup sederhana'},allLbl:'Bab 1–2'}),
  math:Object.assign(old.math,{sub:'Jumat 4 Des · Bab 1–4',babs:['b1','b2','b3','b4'],blbl:{b1:'Bab 1 Bilangan',b2:'Bab 2 Tambah & kurang',b3:'Bab 3 Bangun datar & ruang',b4:'Bab 4 Posisi & pola'},allLbl:'Bab 1–4'})});
+/* ---------- 🎯 Simulasi ASAS: satu paket per mapel, urut seperti ujian ---------- */
+const rr=(arr,key,n)=>{const G={};shuf(arr).forEach(q=>{const b=key(q);(G[b]=G[b]||[]).push(q)});const ks=Object.keys(G),out=[];let i=0;while(out.length<n&&ks.some(b=>G[b].length)){const b=ks[i++%ks.length];if(G[b].length)out.push(G[b].shift())}return out};
+const SIMS={};const sec=(k,lbl,list)=>{(SIMS[k]=SIMS[k]||[]).push(...list.map(q=>Object.assign({},q,{bab:'sim',q:`${lbl} · ${q.q}`})))};
+const M0=QS.mand,mf=f=>M0.filter(f),isA=q=>q.bab==='asas',bb=q=>q.bab;
+sec('mand','1 听力 Mendengar',rr(mf(q=>q.say&&q.lang==='zh'&&q.o&&/听写|听力/.test(q.q)),bb,8));
+const ZC=[['谢谢你！','不用谢。',['没关系。','对不起。']],['对不起！','没关系。',['不用谢。','再见！']],['这是你的书吗？','不是，这是云云的书。',['是的，这是她的笔。','我在家里看书。']],['今天星期几？ (kalender: Rabu)','今天星期三。',['今天星期五。','明天星期三。']],
+ ['你今年几岁？','我今年七岁。',['我有七本书。','今天星期七。']],['你会做什么事？','我会收拾小房间。',['我是小学生。','我喜欢小猫。']],['他是谁？ (gambar: kakek)','他是我的爷爷。',['她是我的奶奶。','他是我的哥哥。']],['昨天是谁的生日？','昨天是我的生日。',['昨天是星期天。','我们去买东西。']]];
+sec('mand','2 对话 Percakapan',ZC.map(([a,b,w])=>({say:a.replace(/ \(.*\)/,''),lang:'zh',q:`Dengarkan A${/\(/.test(a)?' '+a.match(/\(.*\)/)[0]:''}, lalu pilih jawaban B yang tepat …`,o:shuf([b,...w]),a:b,n:`A: ${a} B: <b>${b}</b> · Ucapkan jawaban B dengan lantang.`})));
+const ZQ=[['你在哪里学习中文？','我在崇仁三语学校学习中文。',['我在家里看书。','我有五个好朋友。']],['老师在学校里教你什么？','老师教我说汉语，写汉字，读儿歌，画画儿。',['我在学校学习中文。','老师喜欢画画儿。']],['你有几个好朋友？','我有五个好朋友。',['我有五本书。','他是我的好朋友。']],['谁是你的好朋友？','云云是我的好朋友。',['我是你的好朋友。','我有好朋友。']],
+ ['这是你画的小鸟吗？','是的，这是我画的小鸟。',['这是我的小猫。','是的，这是我的书。']],['你在家里讲中文吗？','我在家里讲中文。',['我在学校写汉字。','我喜欢中文书。']],['今天星期二，后天星期几？','后天星期四。',['后天星期三。','昨天星期一。']],['星期天你在家里做什么？','星期天我在家里看书和画画儿。',['星期天是我的生日。','我在学校学习中文。']]];
+sec('mand','3 回答问题 Menjawab',ZQ.map(([a,b,w])=>({say:a,lang:'zh',q:'Dengarkan pertanyaan guru, lalu pilih jawaban yang tepat …',o:shuf([b,...w]),a:b,n:`${a} → <b>${b}</b> · Ucapkan jawaban ini dengan lantang.`})));
+[['她是你的好朋友吗？','tā shì nǐ de hǎo péngyou ma'],['同学们喜欢听中文歌。','tóngxuémen xǐhuan tīng zhōngwén gē'],['老师告诉我：“今天是星期五。”','lǎoshī gàosu wǒ: jīntiān shì xīngqīwǔ']]
+ .forEach(([z,p])=>sec('mand','4 读句子 Membaca',[{speak:z,slang:'zh',py:p,q:'Baca kalimat ini dengan lantang',n:z}]));
+sec('mand','5 笔画·部首',[...shuf(mf(q=>isA(q)&&/写笔画/.test(q.q))).slice(0,3),...shuf(mf(q=>isA(q)&&/^部首/.test(q.q))).slice(0,3)]);
+sec('mand','6 组词语',shuf(mf(q=>isA(q)&&/比一比/.test(q.q))).slice(0,5));
+sec('mand','7 选词填空',shuf(mf(q=>isA(q)&&/选词填空/.test(q.q))).slice(0,5));
+sec('mand','8 课文填空',rr(mf(q=>/课文填空/.test(q.q)),bb,4));
+sec('mand','9 翻译',[...shuf(mf(q=>isA(q)&&/翻译成中文/.test(q.q))).slice(0,3),...rr(mf(q=>!isA(q)&&/翻译 · Terjemahkan/.test(q.q)),bb,2)]);
+sec('mand','10 连词成句',[...shuf(mf(q=>isA(q)&&q.build)).slice(0,3),...rr(mf(q=>!isA(q)&&q.build&&typeof q.bab==='number'),bb,2)]);
+sec('mand','11 写汉字',[...shuf(mf(q=>isA(q)&&/看图写汉字/.test(q.q))).slice(0,3),...shuf(mf(q=>isA(q)&&/Hati-hati/.test(q.q))).slice(0,3),...shuf(mf(q=>isA(q)&&/看图写句子/.test(q.q))).slice(0,2)]);
+sec('mand','12 找不同 · 连一连',rr(mf(q=>/找出不同|连一连/.test(q.q)),q=>/找出/.test(q.q)?1:2,3));
+/* B. Inggris */
+const E0=QS.eng;[['tense',6],['article',6],['prep',6],['there',4],['would',4]].forEach(([b,n])=>sec('eng','Grammar',shuf(E0.filter(q=>q.bab===b)).slice(0,n)));
+[['The cat is under the chair.','Where is the cat?','under the chair',['on the chair','next to the chair']],['She goes to school at seven o\'clock.','What time does she go to school?','at seven o\'clock',['at six o\'clock','at eight o\'clock']],
+ ['There are three apples on the table.','How many apples are there?','three',['two','one']],['He plays football on Saturday.','When does he play football?','on Saturday',['on Sunday','on Monday']],
+ ['I have an umbrella and some books.','What do I have?','an umbrella and some books',['an apple and some pencils','a bag and a book']],['My mother drinks tea in the morning.','What does mother drink?','tea',['milk','juice']]]
+ .forEach(([s,qq,a,w])=>sec('eng','Listening',[{say:s,lang:'en',q:`Listen. ${qq}`,o:shuf([a,...w]),a,n:`"${s}" → <b>${a}</b>`}]));
+[['Would you like some milk? (kamu mau)','Yes, please.',['Yes, I am.','No, I like.']],['Would you like an apple? (kamu tidak mau)','No, thank you.',['No, I don\'t.','Yes, please.']],['Is there a pencil in your bag?','Yes, there is.',['Yes, there are.','Yes, it does.']],
+ ['Are there any books on the desk?','Yes, there are.',['Yes, there is.','Yes, they do.']],['Does she like cats?','Yes, she does.',['Yes, she is.','Yes, she do.']],['Where is the ball? (gambar: bola di bawah meja)','It is under the table.',['It is on the table.','There is a ball.']]]
+ .forEach(([s,a,w])=>sec('eng','Conversation',[{say:s.replace(/ \(.*\)/,''),lang:'en',q:`Listen and answer${/\(/.test(s)?' '+s.match(/\(.*\)/)[0]:''} …`,o:shuf([a,...w]),a,n:`${s.replace(/ \(.*\)/,'')} → <b>${a}</b>`}]));
+/* mapel lain */
+const take=(k,plan,lbl)=>plan.forEach(([b,n])=>sec(k,lbl(b),rr(QS[k].filter(q=>q.bab===b),q=>q.sort?'s':q.build?'b':'o',n)));
+take('pak',[['b3',8],['b4',8],['b5',8],['b6',8]],b=>SUBJ.pak.blbl[b].split(' ').slice(0,2).join(' '));
+take('indo',[['b1',10],['b2',20]],b=>b==='b1'?'Bab 1 Teks petunjuk':'Bab 2 Fabel & kata');
+take('pkn',[['garuda',15],['aturan',15]],b=>b==='garuda'?'Bab 1 Garuda':'Bab 2 Aturan');
+take('math',[['b1',10],['b2',9],['b3',8],['b4',5]],b=>'Bab '+b.slice(1));
+Object.entries(SIMS).forEach(([k,L])=>{QS[k]=[...L,...QS[k]];const s=SUBJ[k];s.babs=['sim',...s.babs];s.blbl=Object.assign({},s.blbl,{sim:`🎯 Simulasi ASAS`})});
 })();
 SUBJ_COL.pak=['#6E52A0','#B9A3E0'];applyTheme();
 SICO.pak='<path d="M12 3v18M7 8h10"/>';
