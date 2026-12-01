@@ -14,7 +14,7 @@ PLAN.splice(0,PLAN.length,
  {key:'sen',day:'Senin malam',for:'Selasa, 1 Des',school:[['Info','Masuk 07.00–09.45 · pakai seragam putih kotak'],['Mandarin','ASAS: pelajari sesuai kisi-kisi'],['Agama Kristen','ASAS: pelajari sesuai kisi-kisi (Bab 3, 4, 5, 6)']],
   tasks:[['mand','Mandarin: ⭐ Kisi-kisi ASAS (lembar latihan sekolah)','20 mnt'],['mand','Mandarin Bab 4–6 + soal campuran','10 mnt'],['pak','Agama Kristen Bab 5–6, lalu semua bab','15 mnt']],tip:'Besok masuk 07.00, pulang 09.45. Siapkan seragam putih kotak malam ini. Bawa bekal.'},
  {key:'sel',day:'Selasa malam',for:'Rabu, 2 Des',school:[['B. Indonesia','ASAS: Bab 1 teks petunjuk, Bab 2 fabel']],
-  tasks:[['indo','B. Indonesia: teks petunjuk dan fabel','20 mnt'],['indo','Ulang kata benda, kata sifat, antonim, suku kata, kata tanya','10 mnt']],tip:'Satu mapel saja besok. Baca cerita fabel pelan-pelan.'},
+  tasks:[['indo','B. Indonesia: 🎯 Simulasi ASAS (43 soal)','20 mnt'],['indo','Ulangi soal yang salah + lembar PDF latihan menulis','20 mnt']],tip:'Satu mapel saja besok. Baca cerita fabel pelan-pelan.'},
  {key:'rab',day:'Rabu malam',for:'Kamis, 3 Des',school:[['B. Inggris','ASAS: present tense, a/an/some/any, preposition, there is/are, would you'],['Pendidikan Pancasila','ASAS: Bab 1 Garuda Pancasila, Bab 2 aturan di rumah']],
   tasks:[['eng','B. Inggris: grammar sesuai kisi-kisi','15 mnt'],['pkn','Pendidikan Pancasila Bab 1–2','15 mnt']],tip:'Dua mapel besok. Latih B. Inggris dulu, lalu Pancasila.'},
  {key:'kam',day:'Kamis malam',for:'Jumat, 4 Des',school:[['Matematika','ASAS: Bab 1–4']],
@@ -108,6 +108,168 @@ ia('b2')([
  ['Kata tanya untuk menanyakan waktu adalah …','kapan',['di mana','mengapa'],'Waktu → <b>kapan</b>.'],
  ['Kata tanya untuk menanyakan alasan adalah …','mengapa',['siapa','di mana'],'Alasan → <b>mengapa</b>.'],
  ['"… Kura-kura bisa menang?" Kata tanya yang tepat adalah …','Bagaimana',['Siapa','Di mana'],'Cara → <b>bagaimana</b>.']]);
+{/* ---------- B. Indonesia dari buku Erlangga Sprint & lembar sekolah ---------- */
+const I0=IND.length;
+const RB='Mencuci Rambut<br>Arya rajin mencuci rambutnya agar rambutnya bersih. Rambut Arya menjadi sehat dan wangi.<br>1. Arya menyiram rambutnya dengan air.<br>2. Arya mengambil sampo, lalu menuangkan ke telapak tangan.<br>3. Arya mengusapkan sampo ke rambutnya sampai berbusa.<br>4. Setelah itu, Arya membilas rambutnya dengan air sampai bersih.<br>5. Arya mengeringkan rambutnya dengan handuk.';
+const SP='Membuang Sampah Sesuai Jenisnya<br>1. Perhatikan jenis sampah yang ingin kamu buang.<br>2. Masukkan sampah sisa makanan ke tempat sampah hijau.<br>3. Masukkan sampah plastik ke tempat sampah kuning.<br>4. Masukkan sampah baterai bekas ke tempat sampah merah.<br>5. Tutuplah tempat sampah setelah digunakan.<br>6. Cucilah tanganmu setelah membuang sampah.';
+const TH='Cara Membuat Teh Manis Hangat<br>1. Tuangkan air panas ke dalam gelas.<br>2. Masukkan kantong teh celup.<br>3. Tambahkan gula sesuai selera.<br>4. Aduklah teh hingga gula larut.<br>5. Diamkan selama 3 menit.<br>6. Teh manis siap disajikan.';
+const SPD='Membersihkan Sepeda<br>Rudi mencuci sepedanya dibantu ayahnya.<br>1. Siapkan ember berisi air sabun.<br>2. Basahi sepeda dengan air.<br>3. Celupkan kain lap ke ember berisi air sabun.<br>4. Gosoklah semua bagian sepeda dengan kain lap.<br>5. Bilaslah kembali sepeda dengan air bersih.';
+ia('b1')([
+ ['Teks yang berisi langkah-langkah melakukan suatu kegiatan disebut teks …','petunjuk',['cerita','fabel'],'Teks <b>petunjuk</b>.'],
+ ['Teks petunjuk dapat disebut juga teks …','instruksi',['penjelas','cerita'],'Teks petunjuk = teks <b>instruksi</b>. (Di buku Hector memilih "penjelas"; yang benar instruksi.)'],
+ ['Teks petunjuk memberi …','arahan',['hiburan','hadiah'],'Teks petunjuk memberi <b>arahan</b> yang membantu kita melakukan sesuatu.'],
+ ['Langkah-langkah adalah urutan kegiatan dari … hingga …','awal … akhir',['akhir … awal','tengah … awal'],'Dari <b>awal hingga akhir</b>.'],
+ ['Dengan membaca teks petunjuk, kita dapat melakukan sesuatu dengan …','benar',['salah','asal-asalan'],'Supaya kita melakukannya dengan <b>benar</b>.'],
+ ['Apa yang terjadi jika kita tidak mengikuti langkah yang benar?','hasilnya bisa salah',['hasilnya pasti lebih bagus','tidak ada akibatnya'],'Langkah harus <b>urut</b> supaya hasilnya benar.'],
+ ['KBBI kependekan dari …','Kamus Besar Bahasa Indonesia',['Kitab Bahasa Bacaan Indonesia','Kamus Bacaan Bahasa Inggris'],'KBBI = <b>Kamus Besar Bahasa Indonesia</b>, untuk mencari makna kata.'],
+ ['Makna kata "membilas" adalah …','mencuci yang kedua kalinya dengan air bersih',['memegang sesuatu lalu membawanya','membersihkan dengan sabun saja'],'<b>Membilas</b> = mencuci kedua kalinya (air bersih).'],
+ ['Makna kata "mengambil" adalah …','memegang sesuatu lalu membawanya',['membersihkan dengan air','menuang air'],'<b>Mengambil</b> = memegang sesuatu lalu membawanya.'],
+ ['Makna kata "menyiram" adalah …','membersihkan dengan mengguyurkan air',['memegang lalu membawa','mengeringkan dengan handuk'],'<b>Menyiram</b> = mengguyurkan air.'],
+ ['Makna kata "mencuci" adalah …','membersihkan dengan menggunakan air atau barang cair',['mengeringkan dengan handuk','memotong kuku'],'<b>Mencuci</b>.'],
+ ['Kata-kata sederhana adalah kata yang …','mudah dipahami dan sering dipakai sehari-hari',['sulit dan jarang dipakai','hanya ada di kamus'],'Kata sederhana <b>mudah dipahami</b>.'],
+ ['Mengapa Arya mencuci rambut?','agar rambutnya bersih',['agar rambutnya basah','karena disuruh teman'],'Arya mencuci rambut <b>agar rambutnya bersih</b>.',RB],
+ ['Dua benda yang digunakan untuk mencuci rambut adalah …','sampo dan air',['sabun cuci dan sapu','pasta gigi dan sikat'],'<b>Sampo dan air</b>.',RB],
+ ['Benda untuk mengeringkan rambut Arya adalah …','handuk',['sisir','tisu'],'Arya mengeringkan rambut dengan <b>handuk</b>.',RB],
+ ['Apa yang terjadi jika rambut tidak dicuci?','rambut menjadi kotor dan bau',['rambut menjadi wangi','rambut makin bersih'],'Rambut <b>kotor dan bau</b>.'],
+ ['Langkah ke-3 mencuci rambut adalah …','mengusapkan sampo sampai berbusa',['menyiram rambut dengan air','mengeringkan dengan handuk'],'Langkah 3: <b>usapkan sampo sampai berbusa</b>.',RB],
+ ['Sampah sisa makanan dimasukkan ke tempat sampah berwarna …','hijau',['kuning','merah'],'Sisa makanan → <b>hijau</b>.',SP],
+ ['Sampah plastik dimasukkan ke tempat sampah berwarna …','kuning',['hijau','merah'],'Plastik → <b>kuning</b>.',SP],
+ ['Sampah baterai bekas dimasukkan ke tempat sampah berwarna …','merah',['kuning','hijau'],'Baterai bekas → <b>merah</b>.',SP],
+ ['Setelah membuang sampah, kita harus …','mencuci tangan',['bermain lagi','langsung makan'],'Langkah 6: <b>cucilah tanganmu</b>.',SP],
+ ['Teks petunjuk di atas dibuat untuk menunjukkan cara …','membuat teh manis hangat',['menjual teh manis hangat','meminum teh manis hangat'],'Cara <b>membuat</b>. (Di buku Hector memilih "meminum".)',TH],
+ ['Langkah pertama untuk membuat teh manis hangat adalah …','tuangkan air panas ke dalam gelas',['aduklah teh hingga larut','diamkan selama 3 menit'],'Langkah 1: <b>tuangkan air panas</b>.',TH],
+ ['Bahan yang bisa ditambahkan sesuai selera adalah …','gula',['garam','sirop'],'Tambahkan <b>gula</b> sesuai selera.',TH],
+ ['"Adik mencuci … sebelum makan." Kata yang tepat adalah …','tangan',['kaki','baju'],'Mencuci <b>tangan</b> sebelum makan.'],
+ ['Gambar: Nisa mencuci tangan. Langkah pertama mencuci tangan adalah …','basahkan tangan dengan air',['keringkan tangan dengan tisu','bilaslah tangan'],'Langkah 1: <b>basahkan tangan dengan air</b>.'],
+ ['Langkah pertama mencuci gelas adalah …','basahi gelas dengan air',['bilaslah gelas','letakkan gelas di rak'],'<b>Basahi gelas</b> dulu. Bilas itu langkah ke-3. (Hector menulis "Bilas" di langkah 1.)'],
+ ['Saat menggunting kuku, setelah menjepitkan gunting pada ujung kuku, kita …','menggunting kuku perlahan dengan hati-hati',['membuang gunting','langsung mencuci rambut'],'<b>Guntinglah kuku secara perlahan</b>. Mintalah bimbingan orang tua.'],
+ ['Sisa potongan kuku sebaiknya …','dikumpulkan lalu dibuang ke tempat sampah',['dibiarkan di lantai','dimasukkan ke saku'],'<b>Kumpulkan lalu buang</b> ke tempat sampah.'],
+ ['Benda untuk menggunting kuku adalah …','gunting kuku',['sabun','sikat gigi'],'<b>Gunting kuku</b>. Sabun membersihkan tubuh; sikat gigi untuk menyikat gigi.'],
+ ['Manakah langkah membersihkan sepeda yang sesuai teks?','Basahi sepeda dengan air.',['Siapkan ember berisi kain.','Keringkan sepeda dengan handuk dulu.'],'Sesuai teks: <b>Basahi sepeda dengan air</b>. Embernya berisi air <b>sabun</b>, bukan kain.',SPD],
+ ['Setelah dibantu Ayah, sebaiknya Rudi mengucapkan …','"Terima kasih, Ayah, sudah membantu aku."',['"Maaf, Ayah."','"Permisi, Ayah."'],'Kata ajaib <b>terima kasih</b> karena Ayah sudah membantu.',SPD],
+ ['Kata ajaib yang diucapkan ketika ingin bertanya adalah …','permisi',['silakan','terima kasih'],'<b>Permisi</b> diucapkan ketika ingin berbicara, bertanya, dan lewat di depan orang.'],
+ ['Kata ajaib yang diucapkan ketika memberi izin kepada orang lain adalah …','silakan',['tolong','maaf'],'<b>Silakan</b> = memberi izin.'],
+ ['Kata ajaib yang diucapkan ketika meminta bantuan adalah …','tolong',['silakan','permisi'],'<b>Tolong</b> = meminta bantuan.'],
+ ['Kata ajaib yang diucapkan ketika menerima bantuan, hadiah, atau pujian adalah …','terima kasih',['maaf','permisi'],'<b>Terima kasih</b>.'],
+ ['Kata ajaib yang diucapkan ketika berbuat salah, menolak ajakan, atau menyela pembicaraan adalah …','maaf',['silakan','tolong'],'<b>Maaf</b>.'],
+ ['Saat menerima hadiah, kita TIDAK mengucapkan …','maaf',['terima kasih','terima kasih banyak'],'Saat dapat hadiah ucapkan <b>terima kasih</b>, bukan maaf.'],
+ ['Saat menceritakan kembali teks petunjuk, kita menggunakan bahasa yang …','sopan',['kasar','sesuka hati'],'Bahasa <b>sopan</b> terdengar ramah, teman senang mendengarkan.'],
+ ['Menceritakan kembali isi teks petunjuk dilakukan dengan bahasa …','sendiri',['asing','daerah saja'],'Ceritakan dengan <b>bahasamu sendiri</b>.'],
+ ['Sikap sopan sebelum bercerita di depan kelas adalah …','mengangkat tangan',['berteriak','langsung maju tanpa izin'],'<b>Mengangkat tangan</b> termasuk sikap sopan.'],
+ ['"… kita harus menyikat gigi?" (alasan) Kata tanya yang tepat adalah …','Mengapa',['Siapa','Di mana'],'Alasan → <b>Mengapa</b>.'],
+ ['"… cara menyikat gigi yang benar?" Kata tanya yang tepat adalah …','Bagaimana',['Siapa','Kapan'],'Cara → <b>Bagaimana</b>.'],
+ ['Jawab: "Rina ingin mejanya terlihat rapi." Pertanyaannya adalah …','Siapa yang ingin mejanya terlihat rapi?',['Mengapa meja Rina rapi?','Di mana meja Rina?'],'Orang → <b>Siapa</b> yang ingin mejanya terlihat rapi?'],
+ ['Jawab: "Boby menangis karena jatuh dari sepeda." Pertanyaannya adalah …','Mengapa Boby menangis?',['Siapa yang jatuh?','Kapan Boby menangis?'],'Ada kata "karena" → <b>Mengapa Boby menangis?</b>'],
+ ['Kata tanya "adiksimba" tidak termasuk …','bilamana',['kapan','bagaimana'],'adiksimba: apa, di mana, kapan, siapa, mengapa, bagaimana.'],
+ ['Posisi tubuh yang benar saat menulis adalah …','duduk tegak',['bungkuk','berbaring'],'<b>Duduk tegak</b>, tidak bungkuk.'],
+ ['Kita sebaiknya menulis di tempat yang …','terang',['gelap','berisik'],'Tempat yang <b>terang</b>.'],
+ ['Alas untuk menulis sebaiknya …','rata',['miring','bergelombang'],'Alas yang <b>rata</b>.'],
+ ['Tema dalam teks petunjuk adalah …','hal utama yang dibahas',['nama penulis','gambar di teks'],'Tema = <b>hal utama</b> yang dibahas.'],
+ ['Menulis teks petunjuk bermanfaat untuk …','membantu orang lain melakukan sesuatu dengan benar',['membuat orang bingung','menghibur saja'],'<b>Membantu orang lain</b>.'],
+ ['Kata dasar "menyiram" adalah …','siram',['nyiram','menyir'],'me + <b>siram</b>.'],
+ ['Kata dasar "menuangkan" adalah …','tuang',['nuang','tuangkan'],'me + <b>tuang</b> + kan.'],
+ ['Kata dasar "mengusapkan" adalah …','usap',['ngusap','usapkan'],'meng + <b>usap</b> + kan.'],
+ ['Kata dasar "mengeringkan" adalah …','kering',['ngering','eringkan'],'meng + <b>kering</b> + kan.'],
+ ['Suku kata "menuangkan" adalah …','me-nu-ang-kan',['me-nuang-kan','men-u-ang-kan'],'<b>me-nu-ang-kan</b> (4 suku kata).'],
+ ['Suku kata "mengeringkan" adalah …','me-nge-ring-kan',['meng-er-ing-kan','me-ngering-kan'],'<b>me-nge-ring-kan</b>.'],
+ ['Suku kata "menyiram" adalah …','me-nyi-ram',['meny-i-ram','me-nyiram'],'<b>me-nyi-ram</b>.']]);
+IND.push({bab:'b1',sort:{bins:[['h','Hijau','sisa makanan'],['k','Kuning','plastik'],['m','Merah','baterai']]},q:'Hubungkan sampah dengan warna tempat sampahnya. (sumber: buku hal. 11)',n:'Sisa makanan → hijau, plastik → kuning, baterai bekas → merah.',...{}});
+IND[IND.length-1].sort.items=[['kulit pisang','h'],['nasi sisa','h'],['botol plastik','k'],['kantong plastik','k'],['baterai bekas','m']];
+IND.push({bab:'b1',sort:{bins:[['pm','Permisi','bertanya / lewat'],['tl','Tolong','minta bantuan'],['tk','Terima kasih','dibantu / hadiah'],['mf','Maaf','berbuat salah']],items:[['ingin bertanya kepada guru','pm'],['lewat di depan orang','pm'],['minta diambilkan buku','tl'],['menerima hadiah ulang tahun','tk'],['dipuji guru','tk'],['menabrak teman','mf'],['menolak ajakan bermain','mf']]},q:'Seret setiap keadaan ke kata ajaib yang tepat.',n:'Permisi, tolong, terima kasih, maaf (dan silakan untuk memberi izin).'});
+IND.push({bab:'b1',build:['Ambillah gunting kukumu.','Arahkan gunting kuku ke jari tanganmu.','Jepitkan gunting kuku pada ujung kuku.','Guntinglah kuku secara perlahan.','Buanglah sisa potongan kuku ke tempat sampah.'],bid:1,q:'Urutkan langkah Cara Menggunting Kuku',sub:'Ketuk langkah dari pertama sampai terakhir.',n:'Ambil → arahkan → jepitkan → gunting perlahan → buang.'});
+IND.push({bab:'b1',build:['Basahkan tangan dengan air.','Ambillah sabun secukupnya.','Gosoklah telapak dan punggung tangan.','Gosok sela-sela jari.','Bilaslah tangan dengan air bersih.','Keringkan tangan dengan tisu.'],bid:1,q:'Urutkan langkah Cara Mencuci Tangan yang Benar',sub:'Ketuk langkah dari pertama sampai terakhir.',n:'Basahkan → sabun → gosok telapak → sela jari → bilas → keringkan.'});
+IND.push({bab:'b1',build:['Ambil sepatu.','Longgarkan tali sepatu.','Masukkan kaki ke sepatu.','Ikat tali sepatu.'],bid:1,q:'Urutkan langkah Cara Memakai Sepatu',sub:'Ketuk langkah dari pertama sampai terakhir.',n:'Ambil → longgarkan tali → masukkan kaki → ikat.'});
+IND.push({bab:'b1',build:['Basahi gelas dengan air.','Gosok gelas dengan sabun.','Bilaslah hingga bersih dari sabun.','Letakkan gelas di rak.'],bid:1,q:'Urutkan langkah Cara Mencuci Gelas',sub:'Ketuk langkah dari pertama sampai terakhir.',n:'Basahi → gosok sabun → bilas → letakkan di rak.'});
+IND.push({bab:'b1',build:['Ambil sapu.','Peganglah sapu dengan tangan kanan.','Sapu lantai dari pinggir ke tengah.','Kumpulkan sampah.','Buanglah sampah ke tempat sampah.'],bid:1,q:'Urutkan langkah Menyapu Lantai',sub:'Ketuk langkah dari pertama sampai terakhir.',n:'Ambil sapu → pegang → sapu dari pinggir → kumpulkan → buang.'});
+const DTP='Dua Tupai Bersahabat<br>Di hutan yang lebat, tinggal dua tupai bernama Tina dan Tutu. Suatu sore, Tutu kelaparan. Tina mengajak Tutu ke sarangnya di dekat sungai dan berbagi kacang. Tutu sangat senang.';
+const KRO='Di hutan, hiduplah Karo si kura-kura. Karo adalah kura-kura yang sabar. Ia juga suka menolong. Suatu pagi, ia melihat Rubi si rubah. Rubi tampak gelisah. Karo pun menghampirinya dan bertanya, "Ada apa, Rubi?" "Aku tersesat," kata Rubi. Rubi ingin pergi ke mata air. Akhirnya Karo menuntun Rubi ke sana.';
+const MK='Moli dan Kuku<br>Di hutan, hiduplah Moli dan Kuku, dua beruang petualang. Pada pagi hari, mereka pergi ke sungai menggunakan peta. Kuku bertugas membaca peta. Moli bertugas mengawasi keadaan sekitar. "Maaf Moli, sepertinya kita tersesat. Aku tidak jelas melihat karena mengantuk," kata Kuku. Moli menggantikan Kuku membaca peta. Akhirnya, mereka tiba di sungai pada sore hari.';
+const SMB='Kisah Semut dan Burung Merpati<br>Seekor Semut kehausan dan hanyut di sungai. Burung Merpati yang baik hati menjatuhkan sehelai daun. Semut naik ke daun dan selamat. Beberapa hari kemudian, seorang pemburu mengarahkan senapan ke Merpati. Semut menggigit kaki pemburu. "Aduh!" teriak pemburu kesakitan. Merpati terbang menjauh. Mereka berjanji saling menolong sebagai sahabat.';
+const SK='Kisah Sisi dan Ciko<br>Pada pagi hari di hutan, Sisi si merak suka memamerkan bulunya yang indah. Ia sombong dan tidak mau bermain dengan Ciko si macan tutul. Suatu hari bulu Sisi tersangkut semak berduri. Ciko yang suka menolong membantunya. Sisi malu dan berjanji tidak sombong lagi.';
+const BB='Bebek Hitam dan Bebek Putih<br>Bebek Hitam suka menyelam, Bebek Putih suka berenang cepat. Keduanya baik hati dan suka menolong. Suatu sore hujan turun dan sungai menjadi deras. Mereka saling membantu sampai ke tepi. Esok paginya mereka bermain lagi bersama.';
+ia('b2')([
+ ['Fabel adalah cerita yang tokohnya …','hewan',['manusia','tumbuhan'],'Tokoh fabel = <b>hewan</b> yang bertingkah seperti manusia.'],
+ ['Dalam fabel biasanya berisi pesan yang baik. Pesan itu diharapkan dapat … oleh pembacanya.','dicontoh',['dibiarkan','ditertawakan'],'Pesan baik untuk <b>dicontoh</b>.'],
+ ['Kabar atau berita tentang sesuatu disebut …','informasi',['amanat','latar'],'<b>Informasi</b> = kabar atau berita.'],
+ ['Kata "lebat" dalam "hutan yang lebat" bermakna …','tebal dan rapat sekali',['jarang dan tipis','basah sekali'],'Lebat = <b>tebal dan rapat</b>.',DTP],
+ ['Makna kata "sarang" adalah …','tempat kediaman atau persembunyian',['aliran air yang besar','tanah luas berisi pohon'],'Sarang = <b>tempat tinggal/persembunyian</b>.'],
+ ['Makna kata "sungai" adalah …','aliran air yang besar',['tanah luas berpohon','tempat persembunyian'],'Sungai = <b>aliran air yang besar</b>.'],
+ ['Makna kata "senang" adalah …','suka; gembira',['sedih','takut'],'Senang = <b>suka, gembira</b>.'],
+ ['Watak Tina dalam cerita adalah …','suka berbagi',['sombong','pelit'],'Tina <b>suka berbagi</b>.',DTP],
+ ['Judul yang tepat untuk fabel di atas adalah …','"Karo Si Penolong"',['"Rubi Penolong Karo"','"Karo dan Rubi Tersesat"'],'Karo yang menolong → <b>Karo Si Penolong</b>.',KRO],
+ ['Watak tokoh Karo adalah …','penolong',['sombong','pemalas'],'Karo sabar dan <b>suka menolong</b>.',KRO],
+ ['Latar waktu dalam fabel Karo adalah …','pagi hari',['siang hari','sore hari'],'"Suatu <b>pagi</b> …"',KRO],
+ ['Latar tempat dalam fabel Karo adalah …','hutan',['kebun','pasar'],'"Di <b>hutan</b> …"',KRO],
+ ['Kata "menghampiri" jika diceraikan menurut suku katanya adalah …','meng-ham-pi-ri',['meng-ham-piri','me-ng-ham-pi-ri'],'<b>meng-ham-pi-ri</b>.',KRO],
+ ['Persamaan kata "menghampiri" adalah …','mendekati',['menjauhi','membiarkan'],'Menghampiri = <b>mendekati</b>.'],
+ ['Latar tempat dan waktu di awal cerita Moli dan Kuku adalah …','di hutan dan pagi hari',['di sungai dan sore hari','di kebun binatang dan siang hari'],'Awal cerita: <b>di hutan, pagi hari</b>.',MK],
+ ['Tokoh dalam fabel Moli dan Kuku adalah …','hewan beruang',['monyet dan kelinci','beruang dan kancil'],'Moli dan Kuku = dua <b>beruang</b>.',MK],
+ ['Moli dan Kuku menggunakan peta agar …','tidak tersesat',['mudah melihat gambar','kelihatan keren'],'Peta dipakai agar <b>tidak tersesat</b>.',MK],
+ ['Mengapa Kuku tidak jelas membaca peta?','karena mengantuk',['karena petanya hilang','karena hujan'],'Kuku <b>mengantuk</b>.',MK],
+ ['Watak Kuku yang mengaku tersesat adalah …','jujur',['sombong','pemarah'],'Kuku berkata terus terang: <b>jujur</b>.',MK],
+ ['Lawan kata "pergi" adalah …','pulang',['berangkat','jalan-jalan'],'Pergi >< <b>pulang</b>.'],
+ ['Kata "menggantikan" jika diceraikan menurut suku katanya adalah …','meng-gan-ti-kan',['meng-gan-tikan','meng-ganti-kan'],'<b>meng-gan-ti-kan</b>.',MK],
+ ['Ada berapa tokoh dalam Kisah Semut dan Burung Merpati?','3, yaitu Semut, Merpati, dan Pemburu',['2, yaitu Semut dan Merpati','4, yaitu Semut, Merpati, Pemburu, dan Kancil'],'<b>3 tokoh</b>: Semut, Burung Merpati, Pemburu.',SMB],
+ ['Watak Pemburu dalam cerita adalah …','jahat',['baik hati','suka menolong'],'Pemburu ingin menembak Merpati: <b>jahat</b>.',SMB],
+ ['Tokoh yang dapat ditiru dan alasannya adalah …','Semut dan Merpati, karena mereka saling menolong',['Pemburu, karena ia pemberani','Semut, karena ia hanyut'],'Tulis tokohnya <b>dan alasannya</b> ("karena …").',SMB],
+ ['Pesan cerita Semut dan Burung Merpati adalah …','kita harus saling menolong dan berhati-hati',['kita boleh menembak burung','kita tidak perlu berteman'],'<b>Saling menolong dan berhati-hati</b>.',SMB],
+ ['Watak Sisi si merak adalah …','sombong',['penolong','rajin'],'Sisi suka pamer: <b>sombong</b>.',SK],
+ ['Watak Ciko si macan tutul adalah …','suka menolong',['sombong','pemalas'],'Ciko <b>suka menolong</b>.',SK],
+ ['Latar dalam Kisah Sisi dan Ciko adalah …','hutan, pagi hari',['sungai, malam hari','sekolah, siang hari'],'<b>Hutan, pagi hari</b>.',SK],
+ ['Watak Bebek Hitam dan Bebek Putih adalah …','baik hati dan suka menolong',['sangat penakut','sombong'],'<b>Baik hati, suka menolong</b>. (Jangan centang "sangat penakut".)',BB],
+ ['Bebek yang suka menyelam adalah …','Bebek Hitam',['Bebek Putih','keduanya tidak suka'],'Hitam menyelam, Putih berenang cepat.',BB],
+ ['Unsur fabel yang berupa pelaku dalam cerita disebut …','tokoh',['latar','alur'],'<b>Tokoh</b> = pelaku cerita (dalam fabel: hewan).'],
+ ['Sifat tokoh dalam cerita disebut …','watak',['amanat','alur'],'<b>Watak</b>: ada watak baik dan buruk.'],
+ ['Jalan cerita berupa urutan peristiwa dari awal hingga akhir disebut …','alur',['latar','watak'],'<b>Alur</b>.'],
+ ['Keterangan tentang suasana, tempat, dan waktu dalam cerita disebut …','latar',['tokoh','amanat'],'<b>Latar</b>: tempat, waktu, suasana.'],
+ ['Pesan dalam cerita yang dijelaskan lewat ucapan atau perilaku tokoh disebut …','amanat',['alur','latar'],'<b>Amanat</b>.'],
+ ['"Pagi hari" dalam cerita termasuk latar …','waktu',['tempat','suasana'],'Pagi/siang/sore/malam = latar <b>waktu</b>.'],
+ ['"Sedih" dan "tegang" dalam cerita termasuk latar …','suasana',['tempat','waktu'],'Perasaan = latar <b>suasana</b>.'],
+ ['Saat menceritakan kembali fabel, kita …','cukup menceritakan bagian intinya',['harus menghafal semua kata','menambahkan cerita sesuka hati'],'<b>Tidak perlu menghafal</b>, cukup bagian inti.'],
+ ['Rudi bercerita tentang fabel. Ia harus menggunakan bahasa yang …','sopan',['panjang','sesuka hati Rudi'],'Bahasa <b>sopan</b>.'],
+ ['Yang BUKAN manfaat menceritakan kembali isi fabel adalah …','memberi petunjuk kepada orang lain',['memudahkan memahami cerita','berbagi cerita kepada orang lain'],'Memberi petunjuk = fungsi teks petunjuk, bukan menceritakan fabel.'],
+ ['Rudi tidak paham beberapa kata dalam fabel. Sebaiknya Rudi …','bertanya kepada guru atau mencari di kamus',['diam saja','berhenti membaca'],'<b>Bertanya</b> atau cari di <b>KBBI</b>.'],
+ ['Langkah pertama menulis fabel adalah …','memilih tema',['menambahkan pesan baik','mengakhiri cerita'],'1. Pilih <b>tema</b> (untuk tahu arah cerita).'],
+ ['Langkah-langkah menulis fabel yang tepat adalah …','(1) pilih tema dan (2) tentukan tempat dan waktu cerita',['(3) hilangkan masalah pada tokoh','(4) tambahkan pesan tidak baik'],'Yang tepat: <b>(1) dan (2)</b>. Masalah harus ada, pesan harus baik.'],
+ ['Tema dalam fabel berguna untuk mengetahui …','arah cerita',['nama penulis','jumlah halaman'],'Tema → <b>arah cerita</b>.'],
+ ['Pada musim panas, Semut sibuk mengumpulkan …','makanan',['mainan','air'],'Semut mengumpulkan <b>makanan</b>.'],
+ ['Pada musim apa Kumbang bingung dan kelaparan?','musim hujan',['musim panas','musim bunga'],'Di <b>musim hujan</b>, karena tidak menyimpan makanan.'],
+ ['Kata benda adalah kata yang menunjukkan nama …','benda, orang, hewan, atau tempat',['sifat atau keadaan','perbuatan'],'Kata benda: nama <b>benda, orang, hewan, tempat</b>.'],
+ ['Kata sifat dapat diberi kata … di depannya.','sangat',['sedang','akan'],'Ciri kata sifat: bisa diberi kata <b>sangat</b> (sangat besar).'],
+ ['"Singa gagah" — kata sifatnya adalah …','gagah',['Singa','tidak ada'],'Singa = benda, <b>gagah</b> = sifat.'],
+ ['Manakah yang termasuk kata benda?','peta',['jujur','rajin'],'<b>Peta</b> adalah benda.'],
+ ['Manakah yang termasuk kata sifat?','jujur',['sungai','hutan'],'<b>Jujur</b> = sifat.'],
+ ['Lawan kata "jujur" adalah …','bohong',['benar','baik'],'Jujur >< <b>bohong</b> (bukan "boong").'],
+ ['Lawan kata "lambat" adalah …','cepat',['tepat','pelan'],'Lambat >< <b>cepat</b> (huruf c, bukan "tepat").'],
+ ['Lawan kata "tinggi" adalah …','pendek',['panjang','besar'],'Tinggi >< <b>pendek</b> (untuk orang/hewan) atau rendah.'],
+ ['Lawan kata "keras" adalah …','lunak',['kuat','kasar'],'Keras >< <b>lunak</b>.'],
+ ['Lawan kata "gagah" adalah …','lemah',['kuat','berani'],'Gagah >< <b>lemah</b>.'],
+ ['Lawan kata "suka" adalah …','benci',['senang','gembira'],'Suka >< <b>benci</b>.'],
+ ['Lawan kata "baru" adalah …','lama',['bagus','muda'],'Baru >< <b>lama</b>.'],
+ ['Kata dasar "kehausan" adalah …','haus',['kehaus','hausan'],'ke + <b>haus</b> + an.'],
+ ['Kata dasar "menjatuhkannya" adalah …','jatuh',['jatuhkan','menjatuh'],'men + <b>jatuh</b> + kan + nya.'],
+ ['Kata dasar "mengarahkan" adalah …','arah',['rah','arahkan'],'meng + <b>arah</b> + kan.'],
+ ['Kata dasar "kebetulan" adalah …','betul',['tulan','kebetul'],'ke + <b>betul</b> + an.'],
+ ['Kata dasar "menggigit" adalah …','gigit',['gigi','nggigit'],'meng + <b>gigit</b>.'],
+ ['Suku kata "kehausan" adalah …','ke-ha-us-an',['ke-haus-an','keh-a-us-an'],'<b>ke-ha-us-an</b>.'],
+ ['Suku kata "menjatuhkannya" adalah …','men-ja-tuh-kan-nya',['men-jat-uh-kan-nya','men-jatuh-kan-nya'],'<b>men-ja-tuh-kan-nya</b>.'],
+ ['Suku kata "mengarahkan" adalah …','me-nga-rah-kan',['meng-a-rah-kan','me-ngarah-kan'],'<b>me-nga-rah-kan</b>.'],
+ ['Suku kata "kesakitan" adalah …','ke-sa-kit-an',['ke-sa-ki-tan','kes-a-kit-an'],'<b>ke-sa-kit-an</b>.'],
+ ['Penulisan kalimat yang benar adalah …','Sekolah kami berada di Jalan Raden Rangga Kencana 2A.',['Sekolah kami berada di jalan raden rangga kencana 2A.','sekolah kami berada di Jalan Raden Rangga Kencana 2A'],'Nama jalan ditulis <b>huruf kapital</b> di awal tiap kata; kalimat diakhiri titik.'],
+ ['Penulisan kalimat yang benar adalah …','Berapa umur adikmu sekarang?',['berapa umur adikmu sekarang.','Berapa umur adikmu sekarang!'],'Kalimat tanya diakhiri <b>tanda tanya (?)</b>.'],
+ ['Penulisan kalimat yang benar adalah …','Permisi, bolehkah saya meminta kertas lagi?',['permisi bolehkah saya meminta kertas lagi','Permisi bolehkah saya meminta kertas lagi.'],'Koma setelah kata ajaib, tanda tanya di akhir.'],
+ ['Penulisan kalimat yang benar adalah …','Setiap hari Minggu, Ayah mengajak kami berlibur.',['setiap hari minggu ayah mengajak kami berlibur.','Setiap hari minggu Ayah mengajak kami berlibur'],'Nama hari (<b>Minggu</b>) diawali huruf kapital.']]);
+const URT=['Suatu hari, Kelinci menantang Kura-Kura lomba lari.','Kelinci berlari sangat cepat, lalu beristirahat di bawah pohon rindang.','Kura-Kura berjalan perlahan, tetapi tidak berhenti.','Kelinci terbangun dan kaget melihat Kura-Kura sudah di depan.','Kura-Kura akhirnya sampai di garis akhir lebih dulu.'];
+IND.push({bab:'b2',build:URT,bid:1,q:'Urutkan cerita acak Kelinci dan Kura-Kura (seperti tes sumatif)',sub:'Ketuk kalimat dari awal sampai akhir.',n:'Urutan nomor di soal sekolah: 4 – 2 – 1 – 5 – 3.'});
+IND.push({bab:'b2',build:['Singa tidur di hutan.','Tikus kecil membangunkan Singa.','Singa ingin memakan Tikus, tetapi melepaskannya.','Singa terjerat jaring pemburu.','Tikus menggigit jaring sampai putus.','Singa bebas dan berterima kasih kepada Tikus.'],bid:1,q:'Urutkan cerita Kisah Si Tikus dengan Sang Singa',sub:'Ketuk kalimat dari awal sampai akhir.',n:'Amanat: saling menolong; jangan meremehkan yang kecil.'});
+IND.push({bab:'b2',build:['meng','ham','pi','ri'],bid:1,q:'Susun suku kata menjadi "menghampiri"',sub:'Ketuk suku kata sesuai urutan.',n:'meng-ham-pi-ri.'});
+IND.push({bab:'b2',build:['me','nga','rah','kan'],bid:1,q:'Susun suku kata menjadi "mengarahkan"',sub:'Ketuk suku kata sesuai urutan.',n:'me-nga-rah-kan.'});
+IND.push({bab:'b2',sort:{bins:[['kb','Kata benda','nama benda/hewan/tempat'],['ks','Kata sifat','bisa diberi "sangat"']],items:[['hutan','kb'],['peta','kb'],['sungai','kb'],['jerapah','kb'],['baru','ks'],['jujur','ks'],['rajin','ks'],['lapar','ks']]},q:'Seret kata ke kata benda (B) atau kata sifat (S).',n:'B: hutan, peta, sungai, jerapah. S: baru, jujur, rajin, lapar.'});
+IND.push({bab:'b2',sort:{bins:[['tk','Tokoh','pelaku'],['lt','Latar','tempat/waktu/suasana'],['am','Amanat','pesan']]},q:'Seret ke unsur fabel yang tepat (cerita Karo dan Rubi).',n:'Tokoh: Karo, Rubi. Latar: hutan, pagi. Amanat: tolonglah yang kesulitan.'});
+IND[IND.length-1].sort.items=[['Karo si kura-kura','tk'],['Rubi si rubah','tk'],['hutan','lt'],['pagi hari','lt'],['tolonglah teman yang kesulitan','am']];
+IND.push({bab:'b2',sort:{bins:[['ya','Benar ✓','manfaat menceritakan fabel'],['tdk','Bukan ✗','bukan manfaatnya']],items:[['memudahkan memahami isi cerita','ya'],['bisa berbagi cerita kepada orang lain','ya'],['belajar berbicara dengan percaya diri','ya'],['memberi petunjuk kepada orang lain','tdk']]},q:'Pilihan ganda kompleks: manfaat menceritakan kembali isi fabel.',n:'Memberi petunjuk bukan manfaat menceritakan fabel.'});
+for(let i=I0;i<IND.length;i++)IND[i].src=1;}
+
 IND.push({bab:'b2',build:['Kelinci mengejek Kura-kura.','Mereka lomba lari.','Kelinci tidur di bawah pohon.','Kura-kura sampai lebih dulu.'],bid:1,q:'Susun kalimat menjadi cerita sederhana',sub:'Ketuk kalimat dari awal cerita sampai akhir.',n:'Mengejek → lomba → tidur → Kura-kura menang.'});
 IND.push({bab:'b2',build:['ke','lin','ci'],bid:1,q:'Susun suku kata menjadi kata "kelinci"',sub:'Ketuk suku kata sesuai urutan.',n:'ke-lin-ci.'});
 IND.push({bab:'b2',sort:{bins:[['kb','Kata benda','nama benda'],['ks','Kata sifat','sifat / keadaan']],items:[['pohon','kb'],['sungai','kb'],['meja','kb'],['sombong','ks'],['rajin','ks'],['lambat','ks']]},q:'Seret kata ke kotak yang benar.',n:'Kata benda: pohon, sungai, meja. Kata sifat: sombong, rajin, lambat.'});
@@ -468,7 +630,7 @@ Object.keys(SUBJ).forEach(k=>delete SUBJ[k]);
 Object.assign(SUBJ,{
  mand:Object.assign(old.mand,{sub:'Selasa 1 Des · ⭐ kisi-kisi ASAS + Bab 1–6'}),
  pak:{name:'Agama Kristen',sub:'Selasa 1 Des · Bab 3, 4, 5, 6',c:'#8A5A2B',check:true,babs:['b3','b4','b5','b6','b12'],bonus:['b12'],blbl:{b3:'Bab 3 Maria & Marta · kepada Tuhan',b4:'Bab 4 Daud & Yonatan · petugas sekolah',b5:'Bab 5 Allah memelihara melalui keluarga',b6:'Bab 6 Samuel · bertumbuh di sekolah',b12:'Ulang Bab 1–2: Tabita & Timotius'},allLbl:'Bab 3–6'},
- indo:Object.assign(old.indo,{sub:'Rabu 2 Des · teks petunjuk dan fabel',check:false,babs:['b1','b2','umum'],bonus:['umum'],blbl:{b1:'Bab 1 Teks petunjuk',b2:'Bab 2 Fabel dan kata',umum:'Pengayaan'},allLbl:'Bab 1–2'}),
+ indo:Object.assign(old.indo,{sub:'Rabu 2 Des · teks petunjuk dan fabel',check:false,babs:['b1','b2','umum'],bonus:['umum'],blbl:{b1:'Bab 1 Petunjuk Membuatku Bisa',b2:'Bab 2 Serunya Membaca Fabel',umum:'Pengayaan'},allLbl:'Bab 1–2'}),
  eng:Object.assign(old.eng,{sub:'Kamis 3 Des · grammar sesuai kisi-kisi',check:false,babs:['tense','article','prep','there','would','umum'],bonus:['umum'],blbl:{tense:'Present tense (he/she)',article:'a, an, some, any',prep:'Preposition place & time',there:'There is / there are',would:'Would you like…?',umum:'Kosakata Unit 1–4'},allLbl:'Semua grammar'}),
  pkn:Object.assign(old.pkn,{name:'Pendidikan Pancasila',sub:'Kamis 3 Des · Bab 1 Garuda, Bab 2 aturan di rumah',babs:['garuda','aturan','sederhana'],bonus:['sederhana'],blbl:{garuda:'Bab 1 Garuda Pancasila',aturan:'Bab 2 Aturan di rumah',sederhana:'Hidup sederhana'},allLbl:'Bab 1–2'}),
  math:Object.assign(old.math,{sub:'Jumat 4 Des · Bab 1–4',babs:['b1','b2','b3','b4'],blbl:{b1:'Bab 1 Bilangan',b2:'Bab 2 Tambah & kurang',b3:'Bab 3 Bangun datar & ruang',b4:'Bab 4 Posisi & pola'},allLbl:'Bab 1–4'})});
@@ -506,7 +668,7 @@ const E0=QS.eng;[['tense',6],['article',6],['prep',6],['there',4],['would',4]].f
 const take=(k,plan,lbl)=>plan.forEach(([b,n])=>sec(k,lbl(b),rr(QS[k].filter(q=>q.bab===b),q=>q.sort?'s':q.build?'b':'o',n)));
 [['b3',8],['b4',12],['b5',9],['b6',9]].forEach(([b,n])=>{const L=QS.pak.filter(q=>q.bab===b&&q.src);sec('pak',SUBJ.pak.blbl[b].split(' ·')[0],[...shuf(L.filter(q=>!q.sort)).slice(0,n-(b==='b3'?1:2)),...shuf(L.filter(q=>q.sort)).slice(0,b==='b3'?1:2)])});
 sec('pak','Ulang Bab 1–2',shuf(QS.pak.filter(q=>q.bab==='b12')).slice(0,4));
-take('indo',[['b1',10],['b2',20]],b=>b==='b1'?'Bab 1 Teks petunjuk':'Bab 2 Fabel & kata');
+[['b1',14,3],['b2',22,4]].forEach(([b,n,k])=>{const L=QS.indo.filter(q=>q.bab===b&&q.src);sec('indo',b==='b1'?'Bab 1 Teks petunjuk':'Bab 2 Fabel & kata',[...shuf(L.filter(q=>q.o)).slice(0,n),...shuf(L.filter(q=>!q.o)).slice(0,k)])});
 take('pkn',[['garuda',15],['aturan',15]],b=>b==='garuda'?'Bab 1 Garuda':'Bab 2 Aturan');
 take('math',[['b1',10],['b2',9],['b3',8],['b4',5]],b=>'Bab '+b.slice(1));
 Object.entries(SIMS).forEach(([k,L])=>{QS[k]=[...L,...QS[k]];const s=SUBJ[k];s.babs=['sim',...s.babs];s.blbl=Object.assign({},s.blbl,{sim:`🎯 Simulasi ASAS`})});
