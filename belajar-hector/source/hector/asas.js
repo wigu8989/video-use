@@ -344,6 +344,157 @@ pk('garuda')([
 PKN.push({bab:'garuda',sort:{bins:[['1','Sila 1','Ketuhanan'],['2','Sila 2','Kemanusiaan'],['3','Sila 3','Persatuan']],items:[['bintang','1'],['berdoa sebelum belajar','1'],['rantai','2'],['menolong teman yang jatuh','2'],['pohon beringin','3'],['bermain dengan semua teman','3']]},q:'Seret simbol dan contoh sikap ke silanya.',n:'Bintang: sila 1 · rantai: sila 2 · pohon beringin: sila 3.'});
 PKN.push({bab:'garuda',sort:{bins:[['4','Sila 4','Kerakyatan'],['5','Sila 5','Keadilan sosial']],items:[['kepala banteng','4'],['musyawarah memilih ketua kelas','4'],['padi dan kapas','5'],['berbagi bekal dengan adil','5']]},q:'Seret simbol dan contoh sikap ke silanya.',n:'Kepala banteng: sila 4 · padi dan kapas: sila 5.'});
 
+{/* ---------- Pendidikan Pancasila dari buku Erlangga Sprint ---------- */
+const K0=PKN.length;
+const RN='Menerapkan Pancasila di Rumah<br>Tiap hari, Rani mendapat uang jajan dari ibu. Rani tidak menghabiskan semuanya. Sisa uang jajan Rani selalu ditabung. Rani ingin membeli buku cerita baru. Sepulang sekolah, Rani membantu ibu berkebun. Rani suka merawat bunga bersama ibu. Rani senang melihat tamannya indah. Setiap membantu ibu, Rani selalu berdoa. Rani berharap tanaman mereka tumbuh subur.';
+const NN='Aturan di Rumah Nina<br>Keluarga Nina punya aturan. Setiap selesai bermain, mainan harus dirapikan. Suatu hari, Ibu memanggil Nina. Saat itu Nina sedang bermain. Nina berlari ke arah ibu. Nina lupa merapikan mainannya. Ayah menegur Nina karena melihat mainan berantakan. Nina baru ingat dan kembali ke ruang bermain. Kakak melihat Nina. Kakak membantu Nina merapikan mainannya.';
+pk('garuda')([
+ ['Kata "Pancasila" berasal dari bahasa Sanskerta. "Panca" artinya …','lima',['dasar','satu'],'Panca = <b>lima</b>, sila = dasar.'],
+ ['Kata "sila" artinya …','dasar',['lima','lambang'],'Sila = <b>dasar</b>. Pancasila = lima dasar.'],
+ ['Lambang negara Indonesia adalah …','Garuda Pancasila',['Sang Dwi Warna','Bhinneka Tunggal Ika'],'Lambang negara = <b>Garuda Pancasila</b>.'],
+ ['Pancasila merupakan … negara Indonesia.','dasar',['lagu','bendera'],'Pancasila = <b>dasar negara</b> dan pedoman bersikap.'],
+ ['Kepala Garuda Pancasila menengok ke kanan. Maknanya bangsa Indonesia ingin …','terus berada di arah yang baik',['selalu melihat ke belakang','pergi ke tempat jauh'],'Menengok ke kanan = <b>arah yang baik</b>.'],
+ ['Lambang Garuda Pancasila di kelas dipasang di antara …','foto presiden dan wakil presiden',['jam dinding dan papan tulis','pintu dan jendela'],'Di antara foto <b>presiden dan wakil presiden</b>.'],
+ ['Simbol sila-sila Pancasila terdapat pada … di dada Garuda.','perisai',['pita','sayap'],'Di <b>perisai</b>.'],
+ ['Simbol sila pertama adalah bintang bersudut …','lima',['empat','enam'],'Bintang bersudut <b>lima</b>, kuning emas.'],
+ ['Latar belakang simbol bintang berwarna …','hitam',['merah','putih'],'Latar <b>hitam</b> = warna alam.'],
+ ['Bintang menggambarkan …','cahaya dari Tuhan',['kemakmuran','tenaga rakyat'],'Bintang = <b>cahaya dari Tuhan</b>.'],
+ ['Bunyi sila Pancasila sesuai simbol bintang adalah …','Ketuhanan Yang Maha Esa',['Kemanusiaan yang adil dan beradab','Persatuan Indonesia'],'Bintang = sila 1 <b>Ketuhanan Yang Maha Esa</b>.'],
+ ['Simbol sila kedua berwarna …','kuning emas',['hijau','hitam dan putih'],'Rantai berwarna <b>kuning emas</b>.'],
+ ['Latar simbol rantai berwarna merah. Warna merah melambangkan …','keberanian',['kesucian','kesuburan'],'Merah = <b>keberanian</b>.'],
+ ['Jumlah seluruh mata rantai pada simbol sila kedua adalah …','17',['16','18'],'<b>17</b>: 9 bulat dan 8 persegi.'],
+ ['Rantai pada simbol sila kedua terdiri atas … mata rantai bulat dan 8 persegi.','9',['8','10'],'<b>9 bulat</b>, 8 persegi.'],
+ ['Tali rantai yang tidak terputus bermakna …','generasi penerus yang turun-temurun',['kemakmuran rakyat','tempat berteduh'],'Rantai menyambung = <b>generasi penerus turun-temurun</b>.'],
+ ['Simbol sila ketiga Pancasila adalah …','pohon beringin',['kepala banteng','kapas dan padi'],'Sila 3 = <b>pohon beringin</b>.'],
+ ['Sila Pancasila dengan simbol pohon beringin memiliki nilai …','persatuan',['keadilan','kemanusiaan'],'Beringin = <b>persatuan</b>.'],
+ ['Pohon beringin berwarna hijau. Warna hijau menunjukkan …','kesuburan',['keberanian','kesucian'],'Hijau = <b>kesuburan</b>.'],
+ ['Latar pohon beringin berwarna putih. Warna putih menunjukkan …','kesucian',['keberanian','alam'],'Putih = <b>kesucian</b>.'],
+ ['Simbol yang menggambarkan Indonesia sebagai tempat berteduh bagi rakyatnya adalah …','pohon beringin',['bintang','rantai'],'Beringin besar = <b>tempat berteduh</b>.'],
+ ['Sulur dan akar beringin menjalar ke segala arah. Ini sesuai dengan Indonesia yang …','beragam',['kecil','sepi'],'Keragaman yang <b>menyatu</b>.'],
+ ['Sulur adalah …','batang tipis yang merambat pada tumbuhan',['akar yang besar','daun yang lebar'],'Sulur = <b>batang tipis yang merambat</b>.'],
+ ['Simbol sila keempat adalah …','kepala banteng',['pohon beringin','rantai'],'Sila 4 = <b>kepala banteng</b>.'],
+ ['Kepala banteng berwarna …','hitam dan putih',['kuning emas','hijau'],'<b>Hitam dan putih</b>, latar merah.'],
+ ['Kepala banteng dianggap sebagai …','tenaga rakyat',['cahaya Tuhan','kemakmuran'],'Banteng = <b>tenaga rakyat</b>.'],
+ ['Banteng adalah hewan sosial yang senang …','berkumpul',['menyendiri','tidur'],'Banteng senang <b>berkumpul</b>, seperti rakyat yang bermusyawarah.'],
+ ['Simbol kepala banteng menunjukkan pentingnya …','pendapat rakyat',['makanan rakyat','pakaian rakyat'],'Pentingnya <b>pendapat rakyat</b>.'],
+ ['Simbol sila kelima adalah …','kapas dan padi',['bintang','pohon beringin'],'Sila 5 = <b>kapas dan padi</b>.'],
+ ['Gambar kapas pada simbol sila kelima menggambarkan kebutuhan …','sandang (pakaian)',['pangan (makanan)','agama'],'Kapas = <b>sandang</b>.'],
+ ['Kebutuhan pangan pada simbol sila kelima digambarkan dengan …','padi',['kapas','bintang'],'Padi = <b>pangan</b>.'],
+ ['Kapas dan padi adalah simbol …','kemakmuran',['keberanian','persatuan'],'Kapas dan padi = <b>kemakmuran</b>.'],
+ ['Kemakmuran adalah syarat untuk menjadi negara yang …','adil',['kecil','sepi'],'Kemakmuran syarat negara yang <b>adil</b>.'],
+ ['Benda yang ada di simbol sila kelima Pancasila adalah …','(1) padi dan (2) kapas',['(1) padi dan (3) bintang','(2) kapas dan (3) bintang'],'Sila 5 = <b>padi dan kapas</b>.'],
+ ['Bunyi sila kedua Pancasila adalah …','Kemanusiaan yang adil dan beradab',['Persatuan Indonesia','Ketuhanan Yang Maha Esa'],'Sila 2.'],
+ ['Bunyi sila keempat Pancasila adalah …','Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan',['Keadilan sosial bagi seluruh rakyat Indonesia','Persatuan Indonesia'],'Sila 4.'],
+ ['Bunyi sila kelima Pancasila adalah …','Keadilan sosial bagi seluruh rakyat Indonesia',['Kemanusiaan yang adil dan beradab','Persatuan Indonesia'],'Sila 5.'],
+ ['Semboyan pada pita yang dicengkeram Garuda adalah …','Bhinneka Tunggal Ika',['Merdeka','Tut Wuri Handayani'],'<b>Bhinneka Tunggal Ika</b>.'],
+ ['Bhinneka Tunggal Ika bermakna …','di antara keragaman, bangsa Indonesia adalah satu kesatuan',['bersatu kita teguh','merdeka atau mati'],'Berbeda-beda tetapi tetap <b>satu</b>.'],
+ ['Kata Bhinneka Tunggal Ika diambil dari kitab …','Sutasoma',['Negarakertagama','Alkitab'],'Kitab <b>Sutasoma</b>.'],
+ ['Kitab Sutasoma adalah karangan …','Mpu Tantular',['Mpu Prapanca','Ki Hajar Dewantara'],'<b>Mpu Tantular</b>.'],
+ ['Manakah yang BUKAN keragaman Indonesia?','keragaman jenis rumah sakit',['keragaman agama','keragaman suku bangsa'],'Keragaman Indonesia: agama, suku bangsa, bahasa, budaya.'],
+ ['Tempat ibadah umat Buddha adalah …','wihara',['pura','kelenteng'],'Buddha = <b>wihara</b>. Pura = Hindu, kelenteng = Konghucu.'],
+ ['Tempat ibadah umat Hindu adalah …','pura',['wihara','masjid'],'Hindu = <b>pura</b>.'],
+ ['Sila pertama mengandung nilai …','Ketuhanan',['kerakyatan','keadilan'],'Sila 1 = nilai <b>Ketuhanan</b>.'],
+ ['Sila keempat mengandung nilai …','kerakyatan',['persatuan','Ketuhanan'],'Sila 4 = nilai <b>kerakyatan</b>.'],
+ ['Sila kelima mengandung nilai …','keadilan',['persatuan','kemanusiaan'],'Sila 5 = nilai <b>keadilan</b>.'],
+ ['Tenggang rasa berarti …','menghargai perasaan orang lain',['mementingkan diri sendiri','memaksakan pendapat'],'Tenggang rasa = <b>menghargai perasaan orang lain</b> (sila 2).'],
+ ['Musyawarah adalah …','berbicara bersama untuk mencapai kesepakatan',['bertengkar mencari pemenang','keputusan satu orang saja'],'Musyawarah = <b>berbicara bersama</b> untuk kesepakatan.'],
+ ['Keputusan musyawarah harus diterima dengan …','ikhlas',['marah','terpaksa'],'Terima hasil musyawarah dengan <b>ikhlas</b>, walau tidak sesuai pendapat kita.'],
+ ['Saat musyawarah, sebelum berpendapat kita sebaiknya …','mengangkat tangan',['langsung berteriak','memotong pembicaraan teman'],'<b>Angkat tangan</b>, pakai bahasa sopan, jangan memotong.'],
+ ['Kamu dan adikmu memiliki hobi berbeda. Agar dapat melakukan kegiatan bersama, sebaiknya …','melakukan hobi bersama secara bergantian',['saling merendahkan hobi','meminta adik selalu ikut hobimu'],'<b>Bergantian</b>.'],
+ ['Penerapan sila kedua Pancasila ditunjukkan pada tindakan …','menyayangi anggota keluarga',['mengambil mainan adik','rajin belajar agar meraih prestasi'],'Menghormati dan menyayangi keluarga = sila 2.'],
+ ['Anak rajin belajar di meja belajarnya. Tindakan ini penerapan sila ke- …','5',['1','3'],'Rajin belajar agar berprestasi = sila <b>5</b>.'],
+ ['Ina melihat Indri membawa banyak buku dan kesulitan. Ina sebaiknya …','menawarkan bantuan',['pura-pura tidak melihat','menunggu teman lain membantu'],'<b>Menawarkan bantuan</b> (sila 2).'],
+ ['Dani membeli tas dari daerah saat berlibur dan bangga memakai tas buatan dalam negeri. Ini penerapan sila ke- …','3',['1','2'],'Bangga produk dalam negeri = <b>persatuan</b>, sila 3.'],
+ ['Menyukai makanan tradisional Indonesia merupakan sikap …','cinta tanah air',['suka bekerja keras','saling menghormati'],'Makanan tradisional = <b>cinta tanah air</b> (sila 3).'],
+ ['Tika menolong ibu mencuci buah. Tindakan Tika penerapan sila ke- …','2',['1','4'],'Membantu anggota keluarga = sila <b>2</b>.'],
+ ['Menabung uang jajan dan berhemat adalah penerapan sila ke- …','5',['4','3'],'Berhemat dan menabung = sila <b>5</b>. (Di buku Hector menulis 4.)'],
+ ['Bermain sesuai saran Nisa setelah berdiskusi adalah penerapan sila ke- …','4',['1','2'],'Menerima hasil musyawarah = sila <b>4</b>.'],
+ ['Berdoa sebelum melakukan kegiatan di rumah adalah penerapan sila ke- …','1',['3','5'],'Sila <b>1</b>.'],
+ ['Ikut serta saat keluarga bekerja bersama (gotong royong) adalah penerapan sila ke- …','3',['1','4'],'Gotong royong = <b>persatuan</b>, sila 3.'],
+ ['Memilih ketua kelas dapat dilakukan dengan cara …','musyawarah atau voting',['berkelahi','undian tanpa setuju'],'<b>Musyawarah</b> atau voting (suara terbanyak).'],
+ ['Murid kelas 2A memilih ketua kelas. Dimas menerima keputusan dengan ikhlas. Dimas menerapkan sila …','keempat',['kedua','ketiga'],'Sila <b>keempat</b>.'],
+ ['Randi mengantre dengan tertib saat jajan di kantin. Sikap Randi menunjukkan nilai …','keadilan',['persatuan','Ketuhanan'],'Antre = adil, menghargai hak teman.'],
+ ['"Aku makan di luar, ya." Teman sedang berpuasa. Ini contoh sila ke- …','1',['4','5'],'Tidak mengganggu teman beribadah = sila <b>1</b>.'],
+ ['"Selamat pagi, Pak." Menyapa penjaga sekolah adalah penerapan sila ke- …','2',['1','4'],'Menghargai semua warga sekolah = sila <b>2</b>.'],
+ ['Membawa bekal makanan tradisional ke sekolah adalah penerapan sila ke- …','3',['2','4'],'Sila <b>3</b>.'],
+ ['"Bagus sekali puisimu, Lusi." Memuji hasil karya teman adalah penerapan sila ke- …','5',['1','4'],'Sila <b>5</b>.'],
+ ['Budaya adalah …','cara hidup kelompok orang tertentu',['nama sebuah kota','jenis makanan saja'],'Budaya: cara berbicara, berpakaian, makanan.'],
+ ['Hak adalah …','sesuatu yang menjadi milik seseorang',['sesuatu yang harus dilaksanakan','hukuman'],'Hak, misalnya rasa nyaman dan pendidikan.'],
+ ['Kewajiban adalah …','sesuatu yang harus dilaksanakan',['milik seseorang','hadiah'],'Kewajiban, misalnya menjaga kebersihan dan menghormati orang tua.'],
+ ['Pedoman artinya …','petunjuk arah',['hukuman','hadiah'],'Pedoman = <b>petunjuk arah</b>.'],
+ ['Dina sakit. Kalian berdoa agar Dina cepat sembuh. Sila yang diterapkan adalah sila ke- …','1',['3','4'],'Berdoa = sila <b>1</b>.'],
+ ['Ayah, ibu, Rudi, dan adik bermusyawarah tentang tujuan liburan. Rudi akhirnya setuju. Manfaat sikap Rudi adalah …','keluarga menjadi rukun',['Rudi selalu menang','adik menjadi sedih'],'Menerima hasil musyawarah → keluarga <b>rukun</b>.'],
+ ['Rani berdoa agar tanamannya tumbuh subur. Sikap Rani sesuai sila ke- …','1',['2','3'],'Berdoa = sila <b>1</b>.',RN],
+ ['Mengapa Rani senang membantu ibu?','Rani senang tamannya indah dan tanamannya tumbuh subur',['Rani ingin membeli buku cerita','Rani ingin uang jajan'],'Taman indah dan tanaman subur.',RN],
+ ['Apa yang Rani lakukan terhadap uang jajannya?','tidak menghabiskan dan menabung sisanya',['menghabiskan semuanya','memberikan ke teman'],'Sisa uang jajan <b>ditabung</b> (sila 5).',RN]]);
+PKN.push({bab:'garuda',sort:{bins:[['b','Benar ✓',''],['s','Salah ✗','']],items:[['Uang jajan Rani ditabung: sesuai sila ketiga','s'],['Rani membantu ibu berkebun: sesuai sila kedua','b'],['Rani berdoa agar tanaman subur: sesuai sila pertama','b']]},q:'AKM: Benar atau Salah (teks Rani).',read:RN,n:'Menabung = sila 5, bukan sila 3.'});
+PKN.push({bab:'garuda',sort:{bins:[['b','Benar ✓',''],['s','Salah ✗','']],items:[['Umat beragama harus hidup berdampingan','b'],['Sesama manusia harus saling menolong','b'],['Kita perlu membeda-bedakan teman','s'],['Keputusan musyawarah tergantung ketua kelompok','s'],['Sikap adil membuat teman senang bermain bersama','b'],['Persatuan sulit dijaga karena banyak keragaman','s']]},q:'Seret ke Benar atau Salah.',n:'Kita tidak membeda-bedakan teman; musyawarah keputusan bersama.'});
+PKN.push({bab:'garuda',sort:{bins:[['1','Sila 1','bintang'],['2','Sila 2','rantai'],['3','Sila 3','beringin'],['4','Sila 4','banteng'],['5','Sila 5','padi kapas']],items:[['beribadah sesuai ajaran agama','1'],['membantu teman yang kesulitan','2'],['bermain tanpa membedakan budaya','3'],['menyampaikan pendapat dengan santun','4'],['memuji hasil karya teman','5'],['jajan secukupnya','5']]},q:'Hubungkan penerapan dengan silanya.',n:'Lihat contoh penerapan di sekolah, buku hal. 32–36.'});
+PKN.push({bab:'garuda',sort:{bins:[['hi','Hitam','alam'],['me','Merah','keberanian'],['pu','Putih','kesucian'],['hj','Hijau','kesuburan']]},q:'Seret warna ke maknanya.',n:'Hitam alam, merah keberanian, putih kesucian, hijau kesuburan.'});
+PKN[PKN.length-1].sort.items=[['latar bintang','hi'],['latar rantai','me'],['latar banteng','me'],['latar beringin','pu'],['pohon beringin','hj']];
+PKN.push({bab:'garuda',sort:{bins:[['ya','Menghargai keragaman',''],['tdk','Tidak','']],items:[['tidak menjauhi teman berbeda suku','ya'],['memuji pakaian tradisional teman','ya'],['hanya berteman dengan suku yang sama','tdk'],['merasa diri kita yang terbaik','tdk'],['mendahulukan kepentingan bersama','ya']]},q:'Pilihan ganda kompleks: sikap menghargai keragaman.',n:'Tidak membeda-bedakan, mendahulukan kepentingan bersama.'});
+pk('aturan')([
+ ['Aturan merupakan …','ketentuan',['hukuman','hadiah'],'Aturan = <b>ketentuan</b> yang mengatur perilaku.'],
+ ['Aturan dibuat untuk mengatur … seseorang.','perilaku',['pakaian','makanan'],'Mengatur <b>perilaku</b>.'],
+ ['Aturan di rumah dibuat oleh …','ayah dan ibu',['guru','tetangga'],'Dibuat <b>ayah dan ibu</b>.'],
+ ['Berikut yang TIDAK membuat aturan di rumah adalah …','guru',['ibu','ayah'],'<b>Guru</b> membuat aturan di sekolah.'],
+ ['Aturan yang dibuat ayah dan ibu disepakati oleh seluruh …','anggota keluarga',['teman sekolah','tetangga'],'Seluruh <b>anggota keluarga</b>.'],
+ ['Aturan di rumah harus dipatuhi oleh …','anggota keluarga',['tetangga','teman sekolah'],'Semua <b>anggota keluarga</b>.'],
+ ['Aturan di rumah biasanya …','tidak tertulis',['ditulis di koran','dipasang di jalan'],'Biasanya <b>tidak tertulis</b>, tetapi semua harus patuh.'],
+ ['Aturan setiap keluarga …','berbeda-beda',['selalu sama','tidak ada'],'Aturan setiap keluarga <b>berbeda-beda</b>.'],
+ ['Kita harus mematuhi aturan di rumah agar …','hidup teratur',['orang tua merasa sedih','punya banyak teman di sekolah'],'Agar hidup <b>teratur</b>.'],
+ ['Akibat tidak ada aturan di rumah adalah …','anggota keluarga tidak saling menghargai',['rumah menjadi bersih','keluarga makin rukun'],'Tanpa aturan: sesuka hati, rumah kotor, tidak saling menghargai.'],
+ ['Aturan dalam menjaga kebersihan rumah adalah …','merapikan mainan',['tidur tepat waktu','pamit sebelum bermain'],'Kebersihan = <b>merapikan mainan</b>.'],
+ ['Agar dapat bangun tepat waktu, kita harus …','tidur sebelum larut malam',['membersihkan kamar','berdoa sebelum tidur'],'<b>Tidur sebelum larut malam</b>.'],
+ ['Hari sudah siang. Nisa mematikan lampu kamar. Manfaatnya adalah …','hemat listrik',['barang tertata rapi','rumah menjadi bersih'],'<b>Hemat listrik</b>.'],
+ ['Kita boleh bermain di luar rumah. Aturan yang harus dipatuhi sebelum bermain adalah …','meminta izin',['mencuci piring','meminta uang jajan'],'<b>Meminta izin</b> (pamit).'],
+ ['Arya selalu mengulang pelajaran di malam hari. Manfaat yang ia dapat adalah …','berprestasi di sekolah',['jauh dari penyakit','badan menjadi sehat'],'<b>Berprestasi</b>.'],
+ ['Dani menonton televisi hingga larut malam dan sering terlambat. Dani sebaiknya …','tidur lebih cepat',['mengurangi istirahat','terus menonton televisi'],'<b>Tidur lebih cepat</b>.'],
+ ['Rina merapikan tempat tidurnya. Manfaatnya kamar menjadi …','rapi dan nyaman',['kotor','berantakan'],'<b>Rapi dan nyaman</b>.'],
+ ['Sebelum berangkat ke sekolah, kamu harus … kepada orang tua.','pamit',['marah','berbohong'],'<b>Pamit</b>.'],
+ ['Jika melanggar aturan di rumah, kita akan mendapat … dari orang tua.','teguran',['hadiah','pujian'],'<b>Teguran</b>.'],
+ ['Rumah akan tertib jika anggota keluarga … aturan.','mematuhi',['melanggar','melupakan'],'<b>Mematuhi</b> aturan.'],
+ ['Manfaat mematuhi aturan di rumah adalah …','rumah bersih dan nyaman',['rumah kotor dan berdebu','keluarga bertengkar'],'Manfaat: bersih nyaman, disiplin, orang tua tenang, rukun.'],
+ ['Biasa patuh pada aturan membuat kita menjadi anak yang …','mandiri',['manja','malas'],'Patuh → <b>mandiri</b>, tugas orang tua lebih ringan.'],
+ ['Mengapa kita harus meminta izin sebelum bermain?','agar orang tua tenang dan tahu keberadaan kita',['agar mendapat uang jajan','supaya bisa pulang malam'],'Orang tua <b>tenang</b> dan tidak bingung mencari.'],
+ ['Rudi meletakkan sepatu di rak sepatu. Manfaatnya …','rumah rapi dan barang mudah ditemukan',['sepatu cepat rusak','rumah kotor'],'<b>Rapi, mudah ditemukan</b>.'],
+ ['Membuang sampah pada tempatnya membuat kita …','jauh dari kuman',['mudah sakit','dimarahi'],'<b>Jauh dari kuman</b>, kesehatan terjaga.'],
+ ['Bergotong royong membuat pekerjaan rumah …','terasa ringan dan cepat selesai',['makin berat','tidak selesai'],'<b>Ringan</b> dan cepat.'],
+ ['Keluarga Rudi bergotong royong menjaga kebersihan rumah. Pekerjaan menjadi …','ringan',['berat','lama'],'<b>Ringan</b>.'],
+ ['Saat bersantai bersama keluarga, sebaiknya kita …','tidak bermain gawai',['bermain gawai sendiri','pergi ke kamar'],'<b>Tidak bermain gawai</b>.'],
+ ['Adik ingin meminjam mainan kakak. Adik sebaiknya …','meminta izin dulu',['langsung mengambil','menyembunyikannya'],'<b>Minta izin</b>; pemilik merasa dihargai.'],
+ ['Rudi tidak merapikan kamar dan langsung tertidur kelelahan. Akibatnya …','Rudi tidak bisa tidur dengan nyaman',['kamar Rudi bersih','Rudi bangun segar'],'Tidak patuh aturan kebersihan → <b>tidak nyaman</b>.'],
+ ['Lusi meninggalkan piring kotor di meja makan. Akibatnya …','semut datang dan rumah berbau',['meja jadi bersih','rumah wangi'],'Sisa makanan mengundang <b>semut dan kuman</b>.'],
+ ['Gambar: anak meninggalkan piring kotor di meja. Agar tidak terjadi, kita harus …','membereskan piring kotor setelah makan',['membiarkan piring','menambah makanan'],'<b>Bereskan piring</b> setelah makan.'],
+ ['Evan lupa pamit kepada ibu sebelum bermain bola. Akibatnya …','orang tua Evan khawatir',['orang tua senang','Evan dapat hadiah'],'Orang tua <b>khawatir</b>.'],
+ ['Arya tidur terlalu malam dan belum menyiapkan seragam. Akibatnya …','Arya terlambat ke sekolah',['Arya bangun pagi','Arya sempat sarapan'],'Terlambat, lemas, sulit memahami pelajaran.'],
+ ['Di malam hari, kita harus menyiapkan …','buku dan seragam untuk besok',['mainan baru','makanan ringan'],'Siapkan <b>keperluan sekolah</b>.'],
+ ['Nisa sering tidak menggosok gigi sebelum tidur. Akibatnya …','gigi Nisa bolong dan sakit',['gigi Nisa makin kuat','Nisa tidur nyenyak'],'Gigi <b>bolong</b>.'],
+ ['Tidak mendengar nasihat orang tua membuat kita …','tidak disiplin',['makin mandiri','makin pintar'],'<b>Tidak disiplin</b>, orang tua sedih.'],
+ ['Tidak mematuhi aturan bermain dengan kakak atau adik akan menimbulkan …','pertengkaran',['kerukunan','sukacita'],'<b>Pertengkaran</b>.'],
+ ['Akibat tidak mematuhi aturan di rumah adalah …','rumah kotor dan tidak nyaman',['rumah bersih','keluarga rukun'],'Rumah kotor, tidak rukun, mudah sakit.'],
+ ['Anak yang bermain terus dan berkata "Aku mau tidur saja" tanpa merapikan mainan sedang …','tidak mematuhi aturan',['mematuhi aturan','membantu ibu'],'Mainan harus dirapikan setelah bermain.'],
+ ['Keluarga Bagus mematikan lampu sebelum tidur. Akibat jika tidak dipatuhi adalah …','boros listrik dan tidur kurang nyenyak',['hemat listrik','tidur nyenyak'],'<b>Boros listrik</b>.'],
+ ['Rina bangun pagi, merapikan kasur, dan seragam sudah disiapkan sejak malam. Rina adalah anak yang …','disiplin',['malas','pelupa'],'Rina <b>disiplin</b>; manfaatnya tidak terlambat ke sekolah.'],
+ ['Nina merapikan mainan dibantu oleh …','Kakak',['Ibu','Ayah'],'Dibantu <b>Kakak</b>.',NN],
+ ['Siapa yang menegur Nina karena mainan berantakan?','Ayah',['Ibu','Kakak'],'<b>Ayah</b>.',NN],
+ ['Apa aturan di rumah Nina?','setiap selesai bermain, mainan harus dirapikan',['tidak boleh bermain','mainan disimpan kakak'],'Mainan <b>dirapikan</b> setelah bermain.',NN],
+ ['Evan menyimpan mainan di bawah tempat tidur. Akibatnya kamar Evan …','berantakan',['rapi','wangi'],'Kamar <b>berantakan</b>.'],
+ ['Budi tidak merapikan tempat tidur dan barang berjatuhan. Budi sebaiknya …','merapikan tempat tidur dan mengembalikan barang ke tempatnya',['membiarkannya','tidur di tempat lain'],'<b>Rapikan</b> dan kembalikan barang.']]);
+PKN.push({bab:'aturan',sort:{bins:[['b','Benar ✓',''],['s','Salah ✗','']],items:[['Mematuhi aturan membuat rumah terasa nyaman','b'],['Aturan dibuat oleh orang tua','b'],['Aturan semua keluarga pasti sama','s'],['Rumah bersih dan nyaman (manfaat patuh)','b'],['Mudah terkena penyakit (manfaat patuh)','s']]},q:'Seret ke Benar atau Salah.',n:'Aturan tiap keluarga berbeda-beda.'});
+PKN.push({bab:'aturan',sort:{bins:[['b','Benar ✓',''],['s','Salah ✗','']],items:[['Mengucapkan salam saat bertemu guru (penerapan Pancasila di sekolah)','b'],['Membantu ibu merapikan ruang tamu (penerapan di sekolah)','s'],['Rani dan Kakak hidup rukun (teks Nina)','s'],['Keluarga Nina menerapkan aturan dengan disiplin','b']]},q:'Seret ke Benar atau Salah.',n:'Merapikan ruang tamu di rumah, bukan di sekolah. Teks Nina tidak menyebut Rani.'});
+PKN.push({bab:'aturan',sort:{bins:[['ya','Aturan kebersihan ✓',''],['tdk','Bukan ✗','']],items:[['membersihkan debu dengan kemoceng','ya'],['membuang sampah di tempat sampah','ya'],['menyimpan barang di sembarang tempat','tdk']]},q:'Pilihan ganda kompleks: aturan menjaga kebersihan di rumah.',n:'Bersihkan debu, buang sampah di tempatnya.'});
+PKN.push({bab:'aturan',sort:{bins:[['k','Kamar berantakan','merapikan kamar'],['s','Sepatu kotor','sepatu bersih'],['g','Makan sambil main HP','makan tanpa gawai']],items:[['merapikan kamar tidur','k'],['memastikan sepatu bersih saat masuk rumah','s'],['makan tanpa melihat gawai','g']]},q:'Hubungkan gambar dengan aturan yang harus dilaksanakan.',n:'Buku hal. 65.'});
+const RS='Hari sudah mulai malam. Rani segera mematikan televisi. Rani mengerjakan tugas sekolah. Semua alat tulis disimpan ke tempatnya. Rani tidak tidur larut malam. Rani bangun pagi dalam keadaan segar.';
+pk('aturan')([
+ ['Apakah Rani patuh pada aturan?','Ya, Rani patuh pada aturan',['Tidak, Rani melanggar aturan','Rani tidak punya aturan'],'<b>Ya</b>, Rani patuh.',RS],
+ ['Apa manfaat yang Rani rasakan?','Rani bangun pagi dalam keadaan segar',['Rani terlambat ke sekolah','Rani mengantuk di kelas'],'Bangun pagi <b>dalam keadaan segar</b>.',RS],
+ ['Tiga manfaat patuh pada aturan rumah adalah …','rumah bersih dan nyaman, disiplin, keluarga rukun',['rumah kotor, sakit, bertengkar','boros, malas, terlambat'],'Bersih nyaman, disiplin, orang tua tenang, rukun.'],
+ ['Mengapa kita harus membersihkan piring bekas makan?','agar tidak mengundang semut dan kuman penyebab penyakit',['agar piring cepat rusak','supaya ibu marah'],'Sisa makanan mengundang <b>hewan pembawa kuman</b> dan berbau.'],
+ ['Tiga akibat tidak patuh pada aturan kebersihan rumah adalah …','rumah kotor, berbau, dan mudah sakit',['rumah bersih, wangi, sehat','rumah rapi dan nyaman'],'<b>Kotor, bau, mudah sakit</b>.'],
+ ['Mengapa aturan di rumah harus dipatuhi semua anggota keluarga?','agar hidup teratur, nyaman, dan keluarga rukun',['agar rumah menjadi kotor','supaya ayah dan ibu sedih'],'Jawab dengan <b>alasan/manfaat</b> ("agar …"), bukan akibat.']]);
+for(let i=K0;i<PKN.length;i++)PKN[i].src=1;}
+
 /* ---------- Matematika ---------- */
 const MTH=[];const ma=b=>mk(MTH,b);
 const SAT=['','satu','dua','tiga','empat','lima','enam','tujuh','delapan','sembilan'];
@@ -632,7 +783,7 @@ Object.assign(SUBJ,{
  pak:{name:'Agama Kristen',sub:'Selasa 1 Des · Bab 3, 4, 5, 6',c:'#8A5A2B',check:true,babs:['b3','b4','b5','b6','b12'],bonus:['b12'],blbl:{b3:'Bab 3 Maria & Marta · kepada Tuhan',b4:'Bab 4 Daud & Yonatan · petugas sekolah',b5:'Bab 5 Allah memelihara melalui keluarga',b6:'Bab 6 Samuel · bertumbuh di sekolah',b12:'Ulang Bab 1–2: Tabita & Timotius'},allLbl:'Bab 3–6'},
  indo:Object.assign(old.indo,{sub:'Rabu 2 Des · teks petunjuk dan fabel',check:false,babs:['b1','b2','umum'],bonus:['umum'],blbl:{b1:'Bab 1 Petunjuk Membuatku Bisa',b2:'Bab 2 Serunya Membaca Fabel',umum:'Pengayaan'},allLbl:'Bab 1–2'}),
  eng:Object.assign(old.eng,{sub:'Kamis 3 Des · grammar sesuai kisi-kisi',check:false,babs:['tense','article','prep','there','would','umum'],bonus:['umum'],blbl:{tense:'Present tense (he/she)',article:'a, an, some, any',prep:'Preposition place & time',there:'There is / there are',would:'Would you like…?',umum:'Kosakata Unit 1–4'},allLbl:'Semua grammar'}),
- pkn:Object.assign(old.pkn,{name:'Pendidikan Pancasila',sub:'Kamis 3 Des · Bab 1 Garuda, Bab 2 aturan di rumah',babs:['garuda','aturan','sederhana'],bonus:['sederhana'],blbl:{garuda:'Bab 1 Garuda Pancasila',aturan:'Bab 2 Aturan di rumah',sederhana:'Hidup sederhana'},allLbl:'Bab 1–2'}),
+ pkn:Object.assign(old.pkn,{name:'Pendidikan Pancasila',sub:'Kamis 3 Des · Bab 1 Garuda, Bab 2 aturan di rumah',babs:['garuda','aturan','sederhana'],bonus:['sederhana'],blbl:{garuda:'Bab 1 Garuda Pancasila, Lambang Negaraku',aturan:'Bab 2 Pentingnya Patuh pada Aturan di Rumah',sederhana:'Hidup sederhana'},allLbl:'Bab 1–2'}),
  math:Object.assign(old.math,{sub:'Jumat 4 Des · Bab 1–4',babs:['b1','b2','b3','b4'],blbl:{b1:'Bab 1 Bilangan',b2:'Bab 2 Tambah & kurang',b3:'Bab 3 Bangun datar & ruang',b4:'Bab 4 Posisi & pola'},allLbl:'Bab 1–4'})});
 /* ---------- 🎯 Simulasi ASAS: satu paket per mapel, urut seperti ujian ---------- */
 const rr=(arr,key,n)=>{const G={};shuf(arr).forEach(q=>{const b=key(q);(G[b]=G[b]||[]).push(q)});const ks=Object.keys(G),out=[];let i=0;while(out.length<n&&ks.some(b=>G[b].length)){const b=ks[i++%ks.length];if(G[b].length)out.push(G[b].shift())}return out};
@@ -669,7 +820,7 @@ const take=(k,plan,lbl)=>plan.forEach(([b,n])=>sec(k,lbl(b),rr(QS[k].filter(q=>q
 [['b3',8],['b4',12],['b5',9],['b6',9]].forEach(([b,n])=>{const L=QS.pak.filter(q=>q.bab===b&&q.src);sec('pak',SUBJ.pak.blbl[b].split(' ·')[0],[...shuf(L.filter(q=>!q.sort)).slice(0,n-(b==='b3'?1:2)),...shuf(L.filter(q=>q.sort)).slice(0,b==='b3'?1:2)])});
 sec('pak','Ulang Bab 1–2',shuf(QS.pak.filter(q=>q.bab==='b12')).slice(0,4));
 [['b1',14,3],['b2',22,4]].forEach(([b,n,k])=>{const L=QS.indo.filter(q=>q.bab===b&&q.src);sec('indo',b==='b1'?'Bab 1 Teks petunjuk':'Bab 2 Fabel & kata',[...shuf(L.filter(q=>q.o)).slice(0,n),...shuf(L.filter(q=>!q.o)).slice(0,k)])});
-take('pkn',[['garuda',15],['aturan',15]],b=>b==='garuda'?'Bab 1 Garuda':'Bab 2 Aturan');
+[['garuda',17,3],['aturan',15,2]].forEach(([b,n,k])=>{const L=QS.pkn.filter(q=>q.bab===b&&q.src);sec('pkn',b==='garuda'?'Bab 1 Garuda Pancasila':'Bab 2 Patuh aturan di rumah',[...shuf(L.filter(q=>q.o)).slice(0,n),...shuf(L.filter(q=>!q.o)).slice(0,k)])});
 take('math',[['b1',10],['b2',9],['b3',8],['b4',5]],b=>'Bab '+b.slice(1));
 Object.entries(SIMS).forEach(([k,L])=>{QS[k]=[...L,...QS[k]];const s=SUBJ[k];s.babs=['sim',...s.babs];s.blbl=Object.assign({},s.blbl,{sim:`🎯 Simulasi ASAS`})});
 })();
